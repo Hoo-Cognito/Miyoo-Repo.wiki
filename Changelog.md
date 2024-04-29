@@ -1,4 +1,3 @@
----------------------Changelog---------------------
 Bonus links and other mentions...
 
 Untested:
@@ -20,4 +19,4 @@ https://retrocn.com/product/metal-shell-for-miyoo-mini-v2-3-4/~~
 .
 .
 .
-Index: ( Back to the top) https://discord.com/channels/529983248114122762/1198784440365764748/1198784443389853808
+Index: ( Back to the top) 
