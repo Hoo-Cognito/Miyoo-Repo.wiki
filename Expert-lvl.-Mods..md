@@ -1,15 +1,23 @@
 **>RTC<** @t_gecko - @steward_fu 
 Video: https://www.youtube.com/watch?v=jeSDyQ2cRbY
 
-Guide: 
+Guide:
+
 https://github.com/anzz1/miyoomini-resources/wiki/Hardware-Mod:-RTC-on-the-Miyoo-Mini-Plus---Miyoo-Mini
+
 https://steward-fu.github.io/website/handheld/miyoo-mini-plus/rtc.htm
-Wire for bypass RTC https://www.amazon.co.uk/FTVOGUE-Enameled-Winding-Notebook-Motherboard/dp/B07MXHTY42
+
+Wire for bypass RTC 
+https://www.amazon.co.uk/FTVOGUE-Enameled-Winding-Notebook-Motherboard/dp/B07MXHTY42
 
 **>Wifi v2-v4<**WIP @e1000  
-Guide: 
+
+Guide:
+
 https://docs.google.com/presentation/d/1PWbk4ur8O9rSpMFOw4VEO47zfqbBbmQR6XSYY7e6cgU/edit#slide=id.g28ce4500251_0_17
+
 Parts: 
+
 Wifi Chip https://www.aliexpress.us/item/1005005108787638.html
 Peer testing:
 https://discord.com/channels/529983248114122762/1004510206098681968/1217604478723948595
