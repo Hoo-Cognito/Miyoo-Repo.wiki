@@ -1,5 +1,3 @@
-**---------------------Expert level Mods.---------------------**
-
 **>RTC<** @t_gecko - @steward_fu 
 Video: https://www.youtube.com/watch?v=jeSDyQ2cRbY
 Guide: 
