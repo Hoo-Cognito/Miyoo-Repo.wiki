@@ -14,6 +14,7 @@ https://discord.com/channels/529983248114122762/926552349609164872/9368703286998
 
 Miyoo Mini Plus input lag investigation results:
 https://www.reddit.com/r/MiyooMini/comments/1amkq27/miyoo_mini_plus_input_lag_investigation/ @jesseleite 
+
 .
 .
 .
