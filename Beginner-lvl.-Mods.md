@@ -1,5 +1,3 @@
-**---------------------Beginner level Mods.---------------------**
-
 **>Buttons ABXY/ D-pad<**
 Japan - https://various-booth.booth.pm/
 Canada - https://metrogradegoods.com/product-category/retrogame/miyoo-mini-v2/ @metrogradegoods  
