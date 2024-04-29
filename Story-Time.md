@@ -33,17 +33,17 @@ The older brother, bigger and better... In some ways
 
 
 Miyoo Mini v4
-Much are improved with the V4, except the screen, which currently doesnt conform to the primary output of the MB. Which there are now both [firmware](https://miyoo.fandom.com/wiki/V4_Screen) for and [Onion](https://miyoo.fandom.com/wiki/Onion_OS) team have made a working solution aswell, which is included in latest Onion beta 4.3.0
+Much are improved with the V4, except the screen, which currently doesnt conform to the primary output of the MB. Which there are now both [firmware] for and [Onion] team have made a working solution aswell, which is included in latest Onion beta 4.3.0
 
 
 Summarized
 Theres the OG Miyoo Mini V1 (small one with a phone battery),
 
-then the [V2](https://miyoo.fandom.com/wiki/Miyoo_Mini_V2) (New screen, among several regarded as the one with the best screen. small one aswell),
+then the [V2] (New screen, among several regarded as the one with the best screen. small one aswell),
 
 then in some circles a UNICORN "v3" appeared(one with so little in difference that it was practically the same, also small one)... Maybe the Boya batch was the v3 all along?
 
-THEN came the [Plus](https://miyoo.fandom.com/wiki/Miyoo_Mini_Plus)(Big one).
+THEN came the [Plus](Big one).
 
 and theeeeeeeeen the v4(small one aswell), which is a revamp of the v2 with a new screen, slightly different shell, usbc=usbc and new actuators on the board for shoulders, menu, select and start.
 
