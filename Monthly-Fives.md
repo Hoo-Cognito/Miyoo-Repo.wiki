@@ -15,4 +15,4 @@ https://github.com/Rparadise-Team/Koriki/releases
 .
 .
 .
-Index: ( Back to the top) https://discord.com/channels/529983248114122762/1198784440365764748/1198784443389853808
+Index: ( Back to the top)
