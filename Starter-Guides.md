@@ -1,6 +1,9 @@
 https://onionui.github.io/docs/installation
+
 https://miyoo.fandom.com/wiki/Startpage
-http://miyooguide.fireblend.com/docs/FAQ.html @fireblend 
+
+http://miyooguide.fireblend.com/docs/FAQ.html @fireblend
+ 
 https://retrogamecorps.com/2022/05/15/miyoo-mini-v2-guide/
 
 Screen optimization...
@@ -14,4 +17,4 @@ https://www.reddit.com/r/MiyooMini/comments/1amkq27/miyoo_mini_plus_input_lag_in
 .
 .
 .
-*Index: ( Back to the top) https://discord.com/channels/529983248114122762/1198784440365764748/1198784443389853808*
+*Index: ( Back to the top)
