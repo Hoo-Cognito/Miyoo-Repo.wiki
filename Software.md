@@ -35,6 +35,7 @@ Additional Apps
 https://onionui.github.io/docs/community-apps
 
 https://cdn.discordapp.com/attachments/979073647685795880/1061416580380119081/Skraper_Mix_-_Miyoo_Mini_Big_Zoom_by_AchillesPDX.zip?ex=65f62238&is=65e3ad38&hm=66b178f58ca1f1ce4f5df3dc95562928971e3973804f308a2537368691998df7&
+
 .
 .
 .
