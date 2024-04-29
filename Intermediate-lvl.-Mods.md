@@ -14,6 +14,7 @@ https://www.youtube.com/watch?v=7_JrmAXxAW4
 https://www.etsy.com/uk/listing/1691083988/
 
 **>Dying the Miyoo shell<** *(1/4 cup acetone per 2 cups of dye in 8 cups of water at 160 fahrenheit/ 71 celsius)* @roofpooper - @oppapie - @tenlevels 
+
 Extra shells https://www.aliexpress.com/item/1005003782013191.html (order 8 membranes and write in comment which shell you want MMP/ v4) ⁠
 https://discord.com/channels/529983248114122762/1089454583077675058
 Dye company https://www.ritdye.com/color-formulas/valiant-red/
