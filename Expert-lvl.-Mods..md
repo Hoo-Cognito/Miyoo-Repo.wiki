@@ -26,6 +26,7 @@ https://www.aliexpress.com/item/1005006018153062.html
 **>Bluetooth MMP<** @magnefire_ 
 Guide: 
 https://github.com/MagneFire/mmp-kcx
+https://www.reddit.com/r/MiyooMini/comments/15q2mdi/finally_i_got_my_mmp_bluetooth_enabled/
 Parts:
 Pro Micro board: https://www.aliexpress.com/item/1005006345255161.html
 BT. pcb: https://www.aliexpress.com/item/1005005550299725.html
