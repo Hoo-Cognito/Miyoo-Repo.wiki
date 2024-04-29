@@ -9,3 +9,6 @@ Scraping
 https://www.screenscraper.fr/index.php
 
 http://skraper.net/
+
+Cheats
+https://github.com/libretro/libretro-database
