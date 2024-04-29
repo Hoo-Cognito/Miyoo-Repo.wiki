@@ -62,9 +62,14 @@ is starting to peek up behind the horizon. Some claiming release of the first or
 Things to be aware of...
 
 v1 have a phone battery. And v2/v3 have cable battery. V2/V3 is basically the same. Mostly confusion between discrepancies between batches.
+
 Miyoo production up unto the Miyoo plus have been very Inconsistent in general
+
 Some batches had the dreaded boya chip. Some had one kind of blackberry screen, some different hues in colourization of the shells
+
 there is no set fact for how a Miyoo v2-v3 is.
 You can have 3-4 wildly different Miyoo v2
+
 And during the shortage of screens, alot of scammers, scalpers and resellers threw random words into the mix and have completely messed up definitions of the v2 era
+
 So its best to ignore any idea about a so called v3. Because then there might aswell be a V2.5 v2.8 and 2.9
