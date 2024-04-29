@@ -1,5 +1,3 @@
----------------------Overlays---------------------
-
 Overlays @drkhrse
 https://github.com/drkhrse/drkhrse_miyoo_bezels
 
