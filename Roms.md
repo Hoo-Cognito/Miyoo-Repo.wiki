@@ -41,7 +41,7 @@ https://projectpokemon.org/home/files/file/1-pkhex/
 CHDman - Converting .cue to .chd
 https://onionui.github.io/docs/advanced/chdman
 
-NDS Games -
+NDS Games - Having the NDS roms unzipped fasten the Boot up time
 https://docs.google.com/spreadsheets/d/1r3dh8GznwwjizSfvrfPd9BPZaRDdi3STv30-beJNMkM/htmlview
 https://docs.google.com/spreadsheets/d/1vLaDJAc8lNFtCgFqOTe4UUwywDwIgeBAA1N8KyvpDR0/
 https://www.reddit.com/r/MiyooMini/comments/1746jtf/i_tried_100_nds_games_and_made_a_list_which_you/
