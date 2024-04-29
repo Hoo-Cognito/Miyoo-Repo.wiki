@@ -1,5 +1,6 @@
 **>RTC<** @t_gecko - @steward_fu 
 Video: https://www.youtube.com/watch?v=jeSDyQ2cRbY
+
 Guide: 
 https://github.com/anzz1/miyoomini-resources/wiki/Hardware-Mod:-RTC-on-the-Miyoo-Mini-Plus---Miyoo-Mini
 https://steward-fu.github.io/website/handheld/miyoo-mini-plus/rtc.htm
