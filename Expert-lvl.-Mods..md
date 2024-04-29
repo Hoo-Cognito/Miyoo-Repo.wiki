@@ -55,6 +55,7 @@ Parts:
 Pro Micro board: https://www.aliexpress.com/item/1005006345255161.html
 
 BT. pcb: https://www.aliexpress.com/item/1005005550299725.html
+
 .
 .
 .
