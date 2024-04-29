@@ -1,3 +1,15 @@
+D-pad
+
+D-Pad is universal between the Miyoo v2 and Miyoo +
+
+
+Better D-pad stl (removes the need for the tape mod from having longer rod/ higher free clearance.
+
+https://www.thingiverse.com/thing:5691634
+
+
+D-pad mod (fix false diagonals, use kapton tape if available) @hctarks ⁠🔥[miyoo-mini-plus](https://discord.com/channels/529983248114122762/1063196114448289792/1171857622387925063)🔥
+
 ABXY
 Miyoo Mini V.2
 
