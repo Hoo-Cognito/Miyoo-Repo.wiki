@@ -1,5 +1,3 @@
----------------------Software--------------------- 
-
 Desktop Tool for Onion @Schmurtz:onion:
 https://github.com/schmurtzm/Onion-Desktop-Tools/blob/main/README.md 
 
@@ -13,7 +11,7 @@ Game System Sorting @tGecko
 https://discord.com/channels/529983248114122762/1007796369785897090/1212453336037724190
 
 Bluelight for MinUI @desi4175 
- https://github.com/DesiQuintans/adjlcd/
+https://github.com/DesiQuintans/adjlcd/
 
 Clear recent for MinUI
 https://github.com/DesiQuintans/ClearRecent
@@ -40,4 +38,4 @@ https://cdn.discordapp.com/attachments/979073647685795880/1061416580380119081/Sk
 .
 .
 .
-*Index: ( Back to the top) https://discord.com/channels/529983248114122762/1198784440365764748/1198784443389853808*
+*Index: ( Back to the top)
