@@ -1,7 +1,25 @@
-**---------------------Roms---------------------**
-
 Fightclub Rules... It's illegal to share on Discord and in most countries, so don't ask. Internet Archive (dont use the wayback machine ffs. -.-) does though, and so do every major search engine. So get your answers from those. Curated sets exist and 2 major choices are ~~*&!@*&$&*!@)#!@ and !@)^^#&@!*^*~~ Search engine query Miyoo Romset and you might find something "done" or just "tiny". There's even an addon with NDS.
 
+Romsets are pre-compiled/ curated zips of a, usually, vast selection of games across a slew of different game systems.
+
+Some of the favoured sets include
+
+[Done set](https://miyoo.fandom.com/wiki/Done_Set)
+Quack Walks clean curated compilation of a slew of Roms without Parenthesis and bloat.
+
+The newest set, easy drop in setup
+
+Guide:
+
+https://docs.google.com/document/d/16rXswBhbYYEM1MP9jBoAohnm3g9zI8FKuhSXSCi3KMA/edit#heading=h.zh00943n7i1w
+
+
+
+Tiny best set
+
+Godhand (defunct)
+
+Mega Pack Raze FPS Games (files for the port folder.)
 Doom WAD collection 
 https://www.reddit.com/r/MiyooMini/comments/194linf/i_have_ported_over_200_doom_wads_for_our_miyoo/
 
@@ -31,4 +49,4 @@ https://www.reddit.com/r/RetroPie/comments/7120yx/ds_games_that_dont_use_touch_s
 .
 .
 .
-*Index: ( Back to the top) https://discord.com/channels/529983248114122762/1198784440365764748/1198784443389853808*
+*Index: ( Back to the top) 
