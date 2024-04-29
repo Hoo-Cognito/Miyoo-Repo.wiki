@@ -8,14 +8,26 @@ https://discord.com/channels/529983248114122762/979073647685795880 - https://dis
 
 **Index:**
 Os Choices ------------------->
-Starter Guides ---------------> 
-Software----------------------> 
-Expert level Mods. -----------> 
-Intermediate level Mods. -----> 
-Beginner level Mods. ---------> 
-Accessoires ------------------> 
-Roms -------------------------> 
-FAQ --------------------------> 
-Overlays ---------------------> 
-Changelog --------------------> 
-Monthly 5's ------------------> 
+
+Starter Guides --------------->
+ 
+Software---------------------->
+ 
+Expert level Mods. ----------->
+ 
+Intermediate level Mods. ----->
+ 
+Beginner level Mods. --------->
+ 
+Accessoires ------------------>
+ 
+Roms ------------------------->
+ 
+FAQ -------------------------->
+ 
+Overlays --------------------->
+ 
+Changelog -------------------->
+ 
+Monthly 5's ------------------>
+ 
