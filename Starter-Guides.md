@@ -1,5 +1,3 @@
-**---------------------Starter guides---------------------**
-
 https://onionui.github.io/docs/installation
 https://miyoo.fandom.com/wiki/Startpage
 http://miyooguide.fireblend.com/docs/FAQ.html @fireblend 
