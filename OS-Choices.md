@@ -40,6 +40,8 @@ Firmware
 
 https://www.lomiyoo.com/en/gujianxiazai.html)
 
+Which one?
+-
 
 Choosing which OS to install, depends on what your needs are.
 
