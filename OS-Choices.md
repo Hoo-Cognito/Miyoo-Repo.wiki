@@ -34,7 +34,10 @@ The first number is the main build if you will. The major. Represents significan
 The second number and the middle is revisions to the former, be it database or its like, which have been overhauled. Added features for instance.
 
 The third number is usually fixes, bugs or other small patch to a kink that was found. Everything from the third number and after is always minor fixes
-.
-.
-.
-*Index: ( Back to the top) 
+
+
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
