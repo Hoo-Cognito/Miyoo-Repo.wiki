@@ -1,63 +1,48 @@
 **>RTC<** @t_gecko - @steward_fu 
 
-Video: https://www.youtube.com/watch?v=jeSDyQ2cRbY
+Video: 
+- https://www.youtube.com/watch?v=jeSDyQ2cRbY
+Guides:
+- https://github.com/anzz1/miyoomini-resources/wiki/Hardware-Mod:-RTC-on-the-Miyoo-Mini-Plus---Miyoo-Mini
+- https://steward-fu.github.io/website/handheld/miyoo-mini-plus/rtc.htm
 
-Guide:
-
-https://github.com/anzz1/miyoomini-resources/wiki/Hardware-Mod:-RTC-on-the-Miyoo-Mini-Plus---Miyoo-Mini
-
-https://steward-fu.github.io/website/handheld/miyoo-mini-plus/rtc.htm
-
-Wire for bypass RTC 
-
-https://www.amazon.co.uk/FTVOGUE-Enameled-Winding-Notebook-Motherboard/dp/B07MXHTY42
+Wire for bypass RTC
+- https://www.amazon.co.uk/FTVOGUE-Enameled-Winding-Notebook-Motherboard/dp/B07MXHTY42
 
 
 
 **>Wifi v2-v4<**WIP @e1000  
 
 Guide:
-
-https://docs.google.com/presentation/d/1PWbk4ur8O9rSpMFOw4VEO47zfqbBbmQR6XSYY7e6cgU/edit#slide=id.g28ce4500251_0_17
-
+- https://docs.google.com/presentation/d/1PWbk4ur8O9rSpMFOw4VEO47zfqbBbmQR6XSYY7e6cgU/edit#slide=id.g28ce4500251_0_17
 Parts: 
-
-Wifi Chip 
-https://www.aliexpress.us/item/1005005108787638.html
-
+- Wifi Chip https://www.aliexpress.us/item/1005005108787638.html
 Peer testing:
-https://discord.com/channels/529983248114122762/1004510206098681968/1217604478723948595
+- https://discord.com/channels/529983248114122762/1004510206098681968/1217604478723948595
 
 
 **>UART/usb port<** @steward_fu @ee1000 
 
 Guides: 
-
-https://steward-fu.github.io/website/handheld/miyoo-mini/uart_pl2303.htm
-
-https://discord.com/channels/529983248114122762/926552349609164872/985021466888269835
-
-https://apuntes.eduardofilo.es/en/2022-08-08_mmiyoo_uart.html
+- https://steward-fu.github.io/website/handheld/miyoo-mini/uart_pl2303.htm
+- https://discord.com/channels/529983248114122762/926552349609164872/985021466888269835
+- https://apuntes.eduardofilo.es/en/2022-08-08_mmiyoo_uart.html
 
 Parts:
-
-https://www.amazon.ca/HiLetgo-CP2102-Module-Converter-Replace/dp/B01N47LXRA/
-https://www.amazon.com/Compact-Converter-C-Type-Connector-Tolerant/dp/B09W2B61HW
-https://www.aliexpress.com/item/1005006018153062.html
+- https://www.amazon.ca/HiLetgo-CP2102-Module-Converter-Replace/dp/B01N47LXRA/
+- https://www.amazon.com/Compact-Converter-C-Type-Connector-Tolerant/dp/B09W2B61HW
+- https://www.aliexpress.com/item/1005006018153062.html
 
 
 **>Bluetooth MMP<** @magnefire_ 
 
 Guide: 
-
-https://github.com/MagneFire/mmp-kcx
-https://www.reddit.com/r/MiyooMini/comments/15q2mdi/finally_i_got_my_mmp_bluetooth_enabled/
+- https://github.com/MagneFire/mmp-kcx
+- https://www.reddit.com/r/MiyooMini/comments/15q2mdi/finally_i_got_my_mmp_bluetooth_enabled/
 
 Parts:
-
-Pro Micro board: https://www.aliexpress.com/item/1005006345255161.html
-
-BT. pcb: https://www.aliexpress.com/item/1005005550299725.html
+- Pro Micro board: https://www.aliexpress.com/item/1005006345255161.html
+- BT. pcb: https://www.aliexpress.com/item/1005005550299725.html
 
 _
 -
