@@ -1,7 +1,5 @@
 https://onionui.github.io/docs/installation
 
-https://miyoo.fandom.com/wiki/Startpage
-
 http://miyooguide.fireblend.com/docs/FAQ.html @fireblend
  
 https://retrogamecorps.com/2022/05/15/miyoo-mini-v2-guide/
