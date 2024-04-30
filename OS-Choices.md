@@ -37,17 +37,6 @@ https://discord.com/channels/529983248114122762/891336865540620338/9748884911524
 
 Choosing which OS to install, depends on what your needs are.
 
-- MinUi is good if you have a "small" selection of games that you know you want to play. Its fast and snappy. Gets you into action faster than the others. But almost no customization or advanced features from a clean install
-(With the fork of MyMinUI and the added features found in [Software](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software) its becoming a more well-rounded option.)
-
-- Allium have a quite decent UI stuck between mini and onion. Were it kinda sits quite well. It does most things very decent.
-
-- Onion is like, give me everything and ill fix it in post. It allows for the most customization and tweaking. It also's includes alot of QOF additions that really streamlines the entire emulator experience.
-
-- Koriki behaves more like a parallel. There's some truly awesome themes. Got new RA integrated with GBA PM support.
-
-- Telmi is a no-nonsense experience for 2 things, audio stories and music. 
-
 Thought for mind... Just put one of each on their own sd cards and have fun. People are different. Some would prefer one OS over another. To sum it up. Those listed so far, are all good. But cater to different needs/ wants. None of them are overall better than the other.
 
 
