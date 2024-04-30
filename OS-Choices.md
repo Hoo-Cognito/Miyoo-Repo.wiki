@@ -25,6 +25,8 @@ Choosing which OS to install, depends on what your needs are.
 
 - Koriki behaves more like a parallel. There's some truly awesome themes. Got new RA integrated with GBA PM support.
 
+- Telmi is a no-nonsense experience for 2 things, audio stories and music. 
+
 Thought for mind... Just put one of each on their own sd cards and have fun. People are different. Some would prefer one OS over another. To sum it up. Those listed so far, are all good. But cater to different needs/ wants. None of them are overall better than the other.
 
 
