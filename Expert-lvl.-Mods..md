@@ -1,6 +1,6 @@
 _**>RTC<**
 -
-_ @t_gecko - @steward_fu
+- @t_gecko - @steward_fu_
 
 Video: 
 - https://www.youtube.com/watch?v=jeSDyQ2cRbY
@@ -13,9 +13,9 @@ Wire for bypass RTC
 - https://www.amazon.co.uk/FTVOGUE-Enameled-Winding-Notebook-Motherboard/dp/B07MXHTY42
 
 
-_**>Wifi v2-v4<**WIP @e1000 
+_**>Wifi v2-v4<**WIP
 -
-_
+- _@e1000_ 
  
 
 Guide:
