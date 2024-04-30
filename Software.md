@@ -1,9 +1,9 @@
 DESKTOP:
-- Desktop Tool for Onion @Schmurtz:onion:
+- Desktop Tool for Onion @Schmurtz
 https://github.com/schmurtzm/Onion-Desktop-Tools/blob/main/README.md 
 
 OS:
-- Onion Subfolders @Schmurtz:onion:
+- Onion Subfolders @Schmurtz
 https://discord.com/channels/529983248114122762/891336865540620338/1168843092368048159
 
 - Onion Game System Sorting @tGecko
