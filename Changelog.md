@@ -16,7 +16,10 @@ Out of production:
 ~~**>Metal (anodized alu.) Shell<** *inbetween->* @retrocn_global_shop 
 https://retrocn.com/product/metal-shell-for-miyoo-mini-v2-3-4/~~
 
-.
-.
-.
-Index: ( Back to the top) 
+Ported Discord Repo to Github
+
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
