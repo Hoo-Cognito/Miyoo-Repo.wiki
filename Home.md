@@ -7,9 +7,9 @@ https://discord.com/channels/529983248114122762/979073647685795880 - https://dis
 **Miyoo Official Store** - https://miyoo.aliexpress.com/store/912663639 (*Firmware: https://www.lomiyoo.com/en/gujianxiazai.html*)
 
 **Index:**
-Os Choices ------------------->
+Os Choices -------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/OS-Choices)
 
-Starter Guides --------------->
+Starter Guides ---------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Starter-Guides)
  
 Software---------------------->
  
