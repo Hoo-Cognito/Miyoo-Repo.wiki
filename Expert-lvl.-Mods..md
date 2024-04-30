@@ -11,7 +11,7 @@ Wire for bypass RTC
 - https://www.amazon.co.uk/FTVOGUE-Enameled-Winding-Notebook-Motherboard/dp/B07MXHTY42
 
 
-_
+_**>Wifi v2-v4<**WIP @e1000 
 -
 _
 
