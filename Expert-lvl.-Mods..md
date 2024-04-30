@@ -1,6 +1,6 @@
-_**>RTC<** @t_gecko - @steward_fu
+_**>RTC<**
 -
-_
+_ @t_gecko - @steward_fu
 
 Video: 
 - https://www.youtube.com/watch?v=jeSDyQ2cRbY
