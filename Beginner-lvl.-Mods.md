@@ -20,7 +20,7 @@ https://www.litnxt.com/products/customize-cross-abxy-buttons-kit-for-miyoo-mini-
 (*removes the need for the tape mod, due to having longer rod/ higher free clearance.*) 
 https://www.thingiverse.com/thing:5691634
 
-**>D-pad<** 
+**D-pad** 
 -
 
 (*fix false diagonals, use kapton tape if available*) @hctarks 
