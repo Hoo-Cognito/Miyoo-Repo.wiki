@@ -4,7 +4,7 @@ Romsets are pre-compiled/ curated zips of a, usually, vast selection of games ac
 
 Some of the favoured sets include
 
-[Done set V2]
+- [Done set V2]
 Quack Walks clean curated compilation of a slew of Roms without Parenthesis and bloat.
 
 The newest set, easy drop in setup
@@ -15,35 +15,35 @@ https://docs.google.com/document/d/16rXswBhbYYEM1MP9jBoAohnm3g9zI8FKuhSXSCi3KMA/
 
 
 
-Tiny best set
+- Tiny best set
 
-Godhand (defunct)
+- Godhand (defunct)
 
-Mega Pack Raze FPS Games (files for the port folder.)
+- Mega Pack Raze FPS Games (files for the port folder.)
 
 
-Doom WAD collection 
+- Doom WAD collection 
 https://www.reddit.com/r/MiyooMini/comments/194linf/i_have_ported_over_200_doom_wads_for_our_miyoo/
 
-Zelda Fan Game Ports @vitty85 
+- Zelda Fan Game Ports @vitty85 
 https://archive.org/details/zelda-fan-game-ports-for-miyoo-mini-onion
 
-Arcade Ports @vitty85 
+- Arcade Ports @vitty85 
 https://archive.org/details/arcade-ports-for-miyoo-mini-onion
 
-Sonic Mania port @Snow 
+- Sonic Mania port @Snow 
 https://www.reddit.com/r/SBCGaming/comments/1byjtvp/sonic_mania_port_for_the_miyoo_mini/
 
-Free/ legal games.
+- Free/ legal games.
 https://gumpyfunction.itch.io/virtual-bmo
 
-Save Edit of Pokemon Games
+- Save Edit of Pokemon Games
 https://projectpokemon.org/home/files/file/1-pkhex/
 
-CHDman - Converting .cue to .chd
+- CHDman - Converting .cue to .chd
 https://onionui.github.io/docs/advanced/chdman
 
-NDS Games - Having the NDS roms unzipped fasten the Boot up time
+- NDS Games - Having the NDS roms unzipped fasten the Boot up time
 https://docs.google.com/spreadsheets/d/1r3dh8GznwwjizSfvrfPd9BPZaRDdi3STv30-beJNMkM/htmlview
 https://docs.google.com/spreadsheets/d/1vLaDJAc8lNFtCgFqOTe4UUwywDwIgeBAA1N8KyvpDR0/
 https://www.reddit.com/r/MiyooMini/comments/1746jtf/i_tried_100_nds_games_and_made_a_list_which_you/
