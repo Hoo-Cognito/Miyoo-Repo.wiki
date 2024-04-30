@@ -1,8 +1,13 @@
 **>Buttons ABXY/ D-pad<**
+
 Japan - https://various-booth.booth.pm/
+
 Canada - https://metrogradegoods.com/product-category/retrogame/miyoo-mini-v2/ @metrogradegoods  
+
 France - https://www.etsy.com/market/sakura_retro_modding @sakuraretromodding 
-USA - https://www.etsy.com/listing/1380102486/ ChristalGems
+
+USA - https://www.etsy.com/listing/1380102486/ 
+ChristalGems
 https://www.litnxt.com/products/customize-cross-abxy-buttons-kit-for-miyoo-mini-plus?variant=41739885314141
 
 
