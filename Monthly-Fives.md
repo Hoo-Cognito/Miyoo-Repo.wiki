@@ -5,8 +5,8 @@ MM/ MMP https://www.aliexpress.us/item/3256806563391410.html
 
 **>New MMP backshell/ shoulder buttons<**
 -
-- (PawGrip GBC-Style Grip | Miyoo Mini+) (Still awaiting arrival to review) @MissionSuccess
-https://www.etsy.com/uk/listing/1691083988/
+- @MissionSuccess
+(PawGrip GBC-Style Grip | Miyoo Mini+) https://www.etsy.com/uk/listing/1691083988/
 
 **>N64 emu<** 
 -
