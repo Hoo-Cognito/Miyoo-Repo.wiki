@@ -2,7 +2,7 @@ Onion
 -
 
 (24.Feb) https://github.com/OnionUI/Onion/releases :@aemiii91 - @t_gecko - @_xk_ - @totofaki-@schmurtz.
-- Onion is like, give me everything and ill fix it in post. It allows for the most customization and tweaking. It also's includes alot of QOF additions that really streamlines the entire emulator experience.
+- Onion is the all-in choice, it has great compabillity across apps, roms and more. It also allows for the most customization and tweaking. It also's includes alot of QOF additions that really streamlines the entire emulator experience.
 
 Allium 
 -
