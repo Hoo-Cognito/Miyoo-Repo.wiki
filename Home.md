@@ -13,7 +13,7 @@ Threads to enjoy while WIP is ongoing here...
 
 - OS Choices -------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/OS-Choices)
 - Starter Guides ---------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Starter-Guides)
-- Software----------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software)
+- Software ---------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software)
 - Expert level Mods. -----------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Expert-lvl.-Mods.)
 - Intermediate level Mods. -----> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Intermediate-lvl.-Mods)
 - Beginner level Mods. ---------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Beginner-lvl.-Mods)
