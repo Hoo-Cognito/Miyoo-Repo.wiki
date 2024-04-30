@@ -7,27 +7,33 @@ https://discord.com/channels/529983248114122762/979073647685795880 - https://dis
 **Miyoo Official Store** - https://miyoo.aliexpress.com/store/912663639 (*Firmware: https://www.lomiyoo.com/en/gujianxiazai.html*)
 
 **Index:**
+
 Os Choices -------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/OS-Choices)
 
 Starter Guides ---------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Starter-Guides)
  
-Software---------------------->
+Software----------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software)
  
-Expert level Mods. ----------->
+Expert level Mods. -----------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Expert-lvl.-Mods.)
  
-Intermediate level Mods. ----->
+Intermediate level Mods. -----> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Intermediate-lvl.-Mods)
  
-Beginner level Mods. --------->
+Beginner level Mods. ---------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Beginner-lvl.-Mods)
  
-Accessoires ------------------>
+Accessoires ------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Accessoires)
  
-Roms ------------------------->
+Roms -------------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Roms)
  
-FAQ -------------------------->
+FAQ --------------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/FAQ)
  
-Overlays --------------------->
+Overlays ---------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Overlays)
  
-Changelog -------------------->
+Changelog --------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Changelog)
  
-Monthly 5's ------------------>
+Monthly 5's ------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Monthly-Fives)
+
+.
+.
+.
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
  
