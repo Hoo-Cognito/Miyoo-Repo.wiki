@@ -7,11 +7,11 @@ MMP https://www.etsy.com/listing/1605492115/
 **Screen Change/repair**
 -
 
-Spare screen https://www.aliexpress.com/item/1005003782013191.html
-For attaching screen to shell https://www.amazon.com/MMOBIEL-Adhesive-Tablets-Digitizer-Professional/dp/B00PVYKPPA
-How to remove old screen: https://discord.com/channels/529983248114122762/891336865540620338/1061697414538473483
+- Spare screen https://www.aliexpress.com/item/1005003782013191.html
+- For attaching screen to shell https://www.amazon.com/MMOBIEL-Adhesive-Tablets-Digitizer-Professional/dp/B00PVYKPPA
+- How to remove old screen: https://discord.com/channels/529983248114122762/891336865540620338/1061697414538473483
 
-For back in the age of the screen drought... Replacing the Miyoo screen with a BB 9900/9930 screen.
+- For back in the age of the screen drought... Replacing the Miyoo screen with a BB 9900/9930 screen.
 https://www.youtube.com/watch?v=7_JrmAXxAW4
 
 **New MMP backshell/ shoulder buttons**
