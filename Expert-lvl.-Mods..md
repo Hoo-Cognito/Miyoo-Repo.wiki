@@ -10,7 +10,8 @@ Guides:
 Wire for bypass RTC
 - https://www.amazon.co.uk/FTVOGUE-Enameled-Winding-Notebook-Motherboard/dp/B07MXHTY42
 
-
+-
+-
 
 **>Wifi v2-v4<**WIP @e1000  
 
@@ -22,6 +23,8 @@ Parts:
 Peer testing:
 - https://discord.com/channels/529983248114122762/1004510206098681968/1217604478723948595
 
+-
+-
 
 **>UART/usb port<** @steward_fu @ee1000 
 
@@ -35,6 +38,8 @@ Parts:
 - https://www.amazon.com/Compact-Converter-C-Type-Connector-Tolerant/dp/B09W2B61HW
 - https://www.aliexpress.com/item/1005006018153062.html
 
+-
+-
 
 **>Bluetooth MMP<** @magnefire_ 
 
