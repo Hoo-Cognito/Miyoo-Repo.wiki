@@ -1,37 +1,38 @@
-Desktop Tool for Onion @Schmurtz:onion:
+- Desktop Tool for Onion @Schmurtz:onion:
 https://github.com/schmurtzm/Onion-Desktop-Tools/blob/main/README.md 
 
-Subfolders @Schmurtz:onion:
+- Subfolders @Schmurtz:onion:
 https://discord.com/channels/529983248114122762/891336865540620338/1168843092368048159
 
-Stress test
+- Stress test
 https://github.com/psiroki/cornellbox/releases
+Cpuclock test: https://discord.com/channels/529983248114122762/1063196114448289792/1234922464597770321
 
-Game System Sorting @tGecko
+- Game System Sorting @tGecko
 https://discord.com/channels/529983248114122762/1007796369785897090/1212453336037724190
 
-Bluelight for MinUI @desi4175 
+- Bluelight for MinUI @desi4175 
 https://github.com/DesiQuintans/adjlcd/
 
-Clear recent for MinUI
+- Clear recent for MinUI
 https://github.com/DesiQuintans/ClearRecent
 
-Drastic (NDS) rework for Miyoo etc. @Steward
+- Drastic (NDS) rework for Miyoo etc. @Steward
 https://github.com/steward-fu/nds
 
-N64 @ Steward
+- N64 @ Steward
 https://github.com/steward-fu/n64
 
-Pico-8 Native Wrapper (help from @Steward sdl lib work) @XK
+- Pico-8 Native Wrapper (help from @Steward sdl lib work) @XK
 https://github.com/XK9274/pico-8-wrapper-miyoo
 
-Miyoo with wifi into a gamepad
+- Miyoo with wifi into a gamepad
 https://github.com/adildsw/WiPadRetro
 
-Saves Back-up app (in testing) @Jesse
+- Saves Back-up app (in testing) @Jesse
 https://github.com/jesseleite/miyoo-onion-backup-saves
 
-Additional Apps
+- Additional Apps
 https://onionui.github.io/docs/community-apps
 
 https://cdn.discordapp.com/attachments/979073647685795880/1061416580380119081/Skraper_Mix_-_Miyoo_Mini_Big_Zoom_by_AchillesPDX.zip?ex=65f62238&is=65e3ad38&hm=66b178f58ca1f1ce4f5df3dc95562928971e3973804f308a2537368691998df7&
