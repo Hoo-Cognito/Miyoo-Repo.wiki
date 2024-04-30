@@ -4,7 +4,7 @@ Romsets are pre-compiled/ curated zips of a, usually, vast selection of games ac
 
 Some of the favoured sets include
 
-[Done set](https://miyoo.fandom.com/wiki/Done_Set)
+[Done set V2]
 Quack Walks clean curated compilation of a slew of Roms without Parenthesis and bloat.
 
 The newest set, easy drop in setup
@@ -48,7 +48,9 @@ https://docs.google.com/spreadsheets/d/1r3dh8GznwwjizSfvrfPd9BPZaRDdi3STv30-beJN
 https://docs.google.com/spreadsheets/d/1vLaDJAc8lNFtCgFqOTe4UUwywDwIgeBAA1N8KyvpDR0/
 https://www.reddit.com/r/MiyooMini/comments/1746jtf/i_tried_100_nds_games_and_made_a_list_which_you/
 https://www.reddit.com/r/RetroPie/comments/7120yx/ds_games_that_dont_use_touch_screen/
-.
-.
-.
-*Index: ( Back to the top) 
+
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
