@@ -73,3 +73,10 @@ You can have 3-4 wildly different Miyoo v2
 And during the shortage of screens, alot of scammers, scalpers and resellers threw random words into the mix and have completely messed up definitions of the v2 era
 
 So its best to ignore any idea about a so called v3. Because then there might aswell be a V2.5 v2.8 and 2.9
+
+
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
