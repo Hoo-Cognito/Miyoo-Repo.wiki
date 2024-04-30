@@ -16,7 +16,8 @@ Kz10 pro and Truthear Hexa 1DD have drivers that yield a better output from the 
 Tests 
 https://discord.com/channels/529983248114122762/1063196114448289792/1197986895762825276
 https://discord.com/channels/529983248114122762/1063196114448289792/1197986815576133753
+
 .
 .
 .
-*Index: ( Back to the top) https://discord.com/channels/529983248114122762/1198784440365764748/1198784443389853808*
+. . . INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
