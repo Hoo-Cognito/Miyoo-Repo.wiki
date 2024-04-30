@@ -1,4 +1,6 @@
-**>RTC<** @t_gecko - @steward_fu 
+_**>RTC<** @t_gecko - @steward_fu
+-
+_
 
 Video: 
 - https://www.youtube.com/watch?v=jeSDyQ2cRbY
@@ -14,9 +16,7 @@ Wire for bypass RTC
 _**>Wifi v2-v4<**WIP @e1000 
 -
 _
-
-
-**>Wifi v2-v4<**WIP @e1000  
+ 
 
 Guide:
 - https://docs.google.com/presentation/d/1PWbk4ur8O9rSpMFOw4VEO47zfqbBbmQR6XSYY7e6cgU/edit#slide=id.g28ce4500251_0_17
@@ -27,12 +27,10 @@ Peer testing:
 - https://discord.com/channels/529983248114122762/1004510206098681968/1217604478723948595
 
 
-_
+_**>UART/usb port<** @steward_fu @ee1000 
 -
 _
 
-
-**>UART/usb port<** @steward_fu @ee1000 
 
 Guides: 
 - https://steward-fu.github.io/website/handheld/miyoo-mini/uart_pl2303.htm
@@ -45,12 +43,10 @@ Parts:
 - https://www.aliexpress.com/item/1005006018153062.html
 
 
-_
+_**>Bluetooth MMP<** @magnefire_ 
 -
 _
 
-
-**>Bluetooth MMP<** @magnefire_ 
 
 Guide: 
 - https://github.com/MagneFire/mmp-kcx
