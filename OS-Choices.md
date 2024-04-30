@@ -2,13 +2,13 @@ Onion
 -
 
 (24.Feb) https://github.com/OnionUI/Onion/releases :@aemiii91 - @t_gecko - @_xk_ - @totofaki-@schmurtz.
-- Onion is the all-in choice, it has great compabillity across apps, roms and more. It also allows for the most customization and tweaking. It also's includes alot of QOF additions that really streamlines the entire emulator experience.
+- Onion is the all-in choice, it has great compabillity across apps, roms and more. It also allows for the most customization and tweaking. Moreover ir includes alot of QOL additions that really streamlines the entire emulator experience.
 
 Allium 
 -
 
 ( 30. Dec.) https://github.com/goweiwen/Allium/releases :@weiwen 
-- Allium have a quite decent UI stuck between mini and onion. Were it kinda sits quite well. It does most things very decent.
+- Allium have a quite decent UI stuck between mini and onion. Were it sits quite well. It does most things very decent. Balance between simple and complex.
 
 MinUI 
 -
