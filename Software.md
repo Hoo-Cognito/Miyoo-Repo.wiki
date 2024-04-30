@@ -1,22 +1,21 @@
+DESKTOP:
 - Desktop Tool for Onion @Schmurtz:onion:
 https://github.com/schmurtzm/Onion-Desktop-Tools/blob/main/README.md 
 
-- Subfolders @Schmurtz:onion:
+OS:
+- Onion Subfolders @Schmurtz:onion:
 https://discord.com/channels/529983248114122762/891336865540620338/1168843092368048159
 
-- Stress test
-https://github.com/psiroki/cornellbox/releases
-Cpuclock test: https://discord.com/channels/529983248114122762/1063196114448289792/1234922464597770321
-
-- Game System Sorting @tGecko
+- Onion Game System Sorting @tGecko
 https://discord.com/channels/529983248114122762/1007796369785897090/1212453336037724190
 
-- Bluelight for MinUI @desi4175 
+- MinUI Bluelight @desi4175 
 https://github.com/DesiQuintans/adjlcd/
 
-- Clear recent for MinUI
+- MinUI - Clear recent @desi4175
 https://github.com/DesiQuintans/ClearRecent
 
+EMUS:
 - Drastic (NDS) rework for Miyoo etc. @Steward
 https://github.com/steward-fu/nds
 
@@ -26,11 +25,16 @@ https://github.com/steward-fu/n64
 - Pico-8 Native Wrapper (help from @Steward sdl lib work) @XK
 https://github.com/XK9274/pico-8-wrapper-miyoo
 
+APPS:
 - Miyoo with wifi into a gamepad
 https://github.com/adildsw/WiPadRetro
 
 - Saves Back-up app (in testing) @Jesse
 https://github.com/jesseleite/miyoo-onion-backup-saves
+
+- APP Stress test
+https://github.com/psiroki/cornellbox/releases
+Cpuclock test: https://discord.com/channels/529983248114122762/1063196114448289792/1234922464597770321
 
 - Additional Apps
 https://onionui.github.io/docs/community-apps
