@@ -2,7 +2,7 @@ Welcome to the Miyoo-Repo wiki!
 
 If anyone have anything to add, kindly PM me with suggestions/ corrections etc.
 Threads to enjoy while WIP is ongoing here...
-https://discord.com/channels/529983248114122762/979073647685795880 - https://discord.com/channels/529983248114122762/1015830105949474836 - https://discord.com/channels/529983248114122762/1004510206098681968
+Retro Game Handhelds https://discord.com/channels/529983248114122762/1063196114448289792 and Retro Handhelds https://discord.com/channels/741895796315914271/1063169113846976552
 
 **Miyoo Official Store** - https://miyoo.aliexpress.com/store/912663639 (*Firmware: https://www.lomiyoo.com/en/gujianxiazai.html*)
 
