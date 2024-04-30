@@ -1,4 +1,4 @@
-**>Cases< **
+**Cases**
 Snapcase
 v2-v4 https://www.printables.com/model/226410
 
