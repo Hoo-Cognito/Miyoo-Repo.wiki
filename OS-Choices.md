@@ -30,9 +30,15 @@ Telmi
 (4. Apr.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
 - Telmi is a no-nonsense experience for 2 things, audio stories and music.
 
-Unbricking Device @icefizz31 
+Unbricking Device 
+-
+- @icefizz31 
 https://discord.com/channels/529983248114122762/891336865540620338/974888491152457758
 
+Firmware
+-
+
+https://www.lomiyoo.com/en/gujianxiazai.html)
 
 
 Choosing which OS to install, depends on what your needs are.
