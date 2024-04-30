@@ -23,7 +23,8 @@ Additional posts:
 https://discord.com/channels/529983248114122762/1063196114448289792/1211888214516695130
 https://www.reddit.com/r/MiyooMini/comments/1bg8704/blue_green_plus_shells/?rdt=41536
 
-.
-.
-.
-*Index: ( Back to the top)
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
