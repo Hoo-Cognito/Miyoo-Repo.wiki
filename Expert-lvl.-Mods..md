@@ -59,7 +59,8 @@ Pro Micro board: https://www.aliexpress.com/item/1005006345255161.html
 
 BT. pcb: https://www.aliexpress.com/item/1005005550299725.html
 
-.
-.
-.
-Index: ( Back to the top)
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
