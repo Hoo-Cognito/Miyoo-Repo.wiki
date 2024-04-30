@@ -3,7 +3,7 @@ Onion (24.Feb) https://github.com/OnionUI/Onion/releases :@aemiii91 - @t_gecko -
 Allium ( 30. Dec.) https://github.com/goweiwen/Allium/releases :@weiwen 
 
 MinUI (28. Jan.) https://github.com/shauninman/MinUI/releases :@shauninman 
-FORK: MyMinUI (16. Apr.) https://github.com/Turro75/MyMinUI/releases @turro75 
+- FORK: MyMinUI (16. Apr.) https://github.com/Turro75/MyMinUI/releases @turro75 
 
 Koriki (9. Apr..) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
 
@@ -17,7 +17,7 @@ https://discord.com/channels/529983248114122762/891336865540620338/9748884911524
 Choosing which OS to install, depends on what your needs are.
 
 - MinUi is good if you have a "small" selection of games that you know you want to play. Its fast and snappy. Gets you into action faster than the others. But almost no customization or advanced features from a clean install
-(With the fork of MyMinUI and the added features found in the [Software](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software) its becoming a more well-rounded option.)
+(With the fork of MyMinUI and the added features found in [Software](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software) its becoming a more well-rounded option.)
 
 - Allium have a quite decent UI stuck between mini and onion. Were it kinda sits quite well. It does most things very decent.
 
