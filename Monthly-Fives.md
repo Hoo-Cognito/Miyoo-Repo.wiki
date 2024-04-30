@@ -12,7 +12,10 @@ https://github.com/adildsw/WiPadRetro
 
 **Koriki 1.4.1 (9. Apr.) **
 https://github.com/Rparadise-Team/Koriki/releases
-.
-.
-.
-Index: ( Back to the top)
+
+
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
