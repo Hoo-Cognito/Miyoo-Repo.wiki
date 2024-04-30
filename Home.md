@@ -2,7 +2,7 @@ Welcome to the Miyoo-Repo wiki!
 
 If anyone have anything to add, kindly PM me (here or on Discord) with suggestions/ corrections etc.
 Threads to enjoy while WIP is ongoing here...
-- Retro Game Handhelds https://discord.com/channels/529983248114122762/1063196114448289792 and 
+- Retro Game Handhelds https://discord.com/channels/529983248114122762/1063196114448289792
 - Retro Handhelds https://discord.com/channels/741895796315914271/1063169113846976552
 
 **Miyoo Official Store** 
