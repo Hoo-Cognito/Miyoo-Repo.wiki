@@ -8,7 +8,8 @@
 
 **Q:** How do i enable sound in Drastic on MinUI? **A:** https://github.com/steward-fu/nds/issues/36
 
-.
-.
-.
-Index: ( Back to the top) 
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
