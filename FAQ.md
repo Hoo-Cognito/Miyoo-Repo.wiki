@@ -1,12 +1,17 @@
-**Q:** My Games don't show up! **A:** Press select and then A, refresh all Roms.
+**Q:** My Games don't show up! 
+-**A:** Press select and then A, refresh all Roms.
 
-**Q:** How do i Reset my Unit. **A:** Hold power button for est. 15 secs. on MMP.
+**Q:** How do i Reset my Unit. 
+-**A:** Hold power button for est. 15 secs. on MMP.
 
-**Q:** My WiFi doesnt work or have a bad connection **A: **Phone hotspot, or try Xk's [Better wifi](https://github.com/XK9274/better-wifi-miyoo). Make sure router and or phone is in compability mode or sends at 2.4ghz.
+**Q:** My WiFi doesnt work or have a bad connection 
+-**A: **Phone hotspot, or try Xk's [Better wifi](https://github.com/XK9274/better-wifi-miyoo). Make sure router and or phone is in compability mode or sends at 2.4ghz.
 
-**Q:** Spotify wont connect or work any longer? **A:** https://discord.com/channels/529983248114122762/1007796369785897090/1213093058640351233
+**Q:** Spotify wont connect or work any longer? 
+-**A:** https://discord.com/channels/529983248114122762/1007796369785897090/1213093058640351233
 
-**Q:** How do i enable sound in Drastic on MinUI? **A:** https://github.com/steward-fu/nds/issues/36
+**Q:** How do i enable sound in Drastic on MinUI? 
+-**A:** https://github.com/steward-fu/nds/issues/36
 
 _
 -
