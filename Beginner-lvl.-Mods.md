@@ -33,7 +33,9 @@ https://discord.com/channels/529983248114122762/1063196114448289792/116333766543
 
 **>Screws<**
 Button head screw M1.7X6MM ( need 8 for first batch of MMP, 6 for concurrent releases.) HPI makes some available in most R/C stores)
-.
-.
-.
-*Index: ( Back to the top) https://discord.com/channels/529983248114122762/1198784440365764748/1198784443389853808*
+
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
