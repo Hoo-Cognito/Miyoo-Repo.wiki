@@ -1,24 +1,24 @@
-**>Cases<**
+**Cases**
 -
 
 
 Snapcase
 - _v2-v4_ https://www.printables.com/model/226410
 
-**>Gripcase<**
+Gripcase
 
 - _v2-v4_ https://www.printables.com/model/297997
 - _MMP_ https://www.printables.com/model/446782
 
-**>Silicone covers<**
+Silicone covers
 - _MM/ MMP_ https://www.aliexpress.us/item/3256806563391410.html
 
-**>Earphones<**
+Earphones
 -
 
 - Kz10 pro and Truthear Hexa 1DD have drivers that yield a better output from the subpar internal specs of the Miyoo.
 
-**>SD-Cards<**
+SD-Cards
 -
 - @t_gecko @akarichan8231 
 Tests 
@@ -29,4 +29,4 @@ _
 -
 _
 
-INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki)
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki#index)
