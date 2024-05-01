@@ -29,6 +29,9 @@ https://archive.org/details/arcade-ports-for-miyoo-mini-onion
 - Sonic Mania port @Snow 
 https://www.reddit.com/r/SBCGaming/comments/1byjtvp/sonic_mania_port_for_the_miyoo_mini/
 
+- Docu about Rare Japanese McD NDS training game
+https://www.youtube.com/watch?v=-e6xOBCAVvA
+
 - Free/ legal games.
 https://gumpyfunction.itch.io/virtual-bmo
 
