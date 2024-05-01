@@ -2,7 +2,6 @@ Fightclub Rules... It's illegal to share on Discord and in most countries, so do
 
 Romsets are pre-compiled/ curated zips of a, usually, vast selection of games across a slew of different game systems.
 
-Some of the favoured sets include
 
 - [Done set V2]
 Quack Walks clean curated compilation of a slew of Roms without Parenthesis and bloat.
