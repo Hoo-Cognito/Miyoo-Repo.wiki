@@ -21,15 +21,15 @@ https://github.com/schmurtzm/Onion-Desktop-Tools/blob/main/README.md
 Now you have a few choices of how to put your Roms on the Miyoo.
 If you feel fancy, then enable wifi. and use an ftp client like samba or something like it...
 Or if you have a big rom set from the get go, plug the SD-card back into your pc and transfer your chosen Romset over.
-Regarding premade [Romsets], they usually come with [scraped] art for their games, and are in correct folders. Just use some Google-Fu magic (please use something else but google though) and you will get hits on which rom sets and where.
+Regarding premade [Romsets](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Roms), they usually come with [scraped] art for their games, and are in correct folders. Just use some Google-Fu magic (please use something else but google though) and you will get hits on which rom sets and where.
 
 After your basic software is all setup, its time to go nuts in modding your Miyoo and accessorizing it with all manner of stuff.
 
 Buttons like the [ABXY], [Better Shoulder Buttons], [D-Pad], [Start/Select/Menu] etc. or changing out the [Speakers] for a more powerful one.
 
-And with all that hard work, better get some [protection], whether it be hardcases, softcases or something entirely else. Take good care of the screen.
+And with all that hard work, better get some [Protection](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Accessoires), whether it be hardcases, softcases or something entirely else. Take good care of the screen.
 
-For more advanced users there is the [Drastic] emulator for NDS titles. And there are a choice of expert [Emulators] to play with aswell.
+For more advanced users there is the [Drastic](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software) (included in Onion, Koriki) emulator for NDS titles. And there are a choice of expert [Emulators] to play with aswell.
 
 
 _
