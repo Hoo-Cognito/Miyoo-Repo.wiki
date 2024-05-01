@@ -32,6 +32,9 @@ https://www.reddit.com/r/SBCGaming/comments/1byjtvp/sonic_mania_port_for_the_miy
 - Free/ legal games.
 https://gumpyfunction.itch.io/virtual-bmo
 
+Stepper (Music/ sequencer)
+https://badd10de.itch.io/stepper-gba
+
 - Save Edit of Pokemon Games
 https://projectpokemon.org/home/files/file/1-pkhex/
 
