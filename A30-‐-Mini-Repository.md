@@ -2,16 +2,11 @@
 
 - Neither Gulikit or K-silver Hall joysticks works in the A30
 
+- Apps, tools and games ported/ made by @Steward https://github.com/steward-fu/website/releases/tag/miyoo-a30
 
+- Firmware etc. https://www.lomiyoo.com/en/gujianxiazai.html 
+Direct Links: (Their site is slow)
+- Miyoo A30 - https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
+- Miyoo A30 FM - https://mega.nz/folder/oOE1RIRK#ny8vRYs_9YOzIdirhWGYTg
 
--Apps, tools and games ported/ made by @Steward
-https://github.com/steward-fu/website/releases/tag/miyoo-a30
-
-- Firmware etc.
-https://www.lomiyoo.com/en/gujianxiazai.html Direct Links: (Their site is slow)
-
-Miyoo A30 https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
-Miyoo A30 FM https://mega.nz/folder/oOE1RIRK#ny8vRYs_9YOzIdirhWGYTg
-
-- Metal shell www.retrocn.com
-https://discord.com/channels/1122515071101309009/1236125116669366363
+- Metal shell www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
