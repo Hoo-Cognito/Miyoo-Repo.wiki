@@ -1,3 +1,9 @@
+- D-pad and ABXY is interchangeable with previous Miyoo's
+
+- Neither Gulikit or K-silver Hall joysticks works in the A30
+
+
+
 -Apps, tools and games ported/ made by @Steward
 https://github.com/steward-fu/website/releases/tag/miyoo-a30
 
