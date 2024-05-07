@@ -38,9 +38,17 @@ https://discord.com/channels/529983248114122762/891336865540620338/9748884911524
 Firmware
 -
 
-https://www.lomiyoo.com/en/gujianxiazai.html)
+https://www.lomiyoo.com/en/gujianxiazai.html
+Direct Links: (Their site is slow)
+- Miyoo A30 https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
+- Miyoo A30 FM https://mega.nz/folder/oOE1RIRK#ny8vRYs_9YOzIdirhWGYTg
+- Miyoo mini V4 https://app.sugarsync.com/iris/wf/D4978471_09235444_474129
+- Miyoo Plus https://app.sugarsync.com/iris/wf/D4978471_09235444_146500
+- Miyoo Mini https://app.sugarsync.com/iris/wf/D4978471_09235444_031505
+- Black-Screen FM cdn.xuansiwei.com/d1017euc7526/1673248832195/jiuheipinggujian.zip
 
-Which one?
+
+Which OS?
 -
 
 Choosing which OS to install, depends on what your needs are.
