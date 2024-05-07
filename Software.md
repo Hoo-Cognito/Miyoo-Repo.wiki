@@ -2,6 +2,12 @@ DESKTOP:
 - Desktop Tool for Onion @Schmurtz
 https://github.com/schmurtzm/Onion-Desktop-Tools/blob/main/README.md 
 
+- Mass zip/ unzip Total Commander
+https://www.ghisler.com/
+
+- Mass rename/ change prefix etc. BulkRename
+https://www.bulkrenameutility.co.uk/Download.php
+
 OS:
 - Onion Subfolders @Schmurtz
 https://discord.com/channels/529983248114122762/891336865540620338/1168843092368048159
