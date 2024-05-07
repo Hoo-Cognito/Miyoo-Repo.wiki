@@ -15,7 +15,7 @@ https://discord.com/channels/529983248114122762/891336865540620338/1168843092368
 - Onion Game System Sorting @tGecko
 https://discord.com/channels/529983248114122762/1007796369785897090/1212453336037724190
 
-- MinUI Bluelight @desi4175 
+- MinUI - Bluelight @desi4175 
 https://github.com/DesiQuintans/adjlcd/
 
 - MinUI - Clear recent @desi4175
