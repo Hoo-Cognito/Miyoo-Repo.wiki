@@ -1,7 +1,9 @@
 Sync Saves
 https://www.reddit.com/r/MiyooMini/comments/1agef0r/guide_to_save_file_syncing_between_mmp_and_steam/?rdt=37990
 
-SD CARD
+- SD CARD
+
+
 
 Splurge the riches for a reputable brand name Micro sd-card. Preferably 128gb.
 
