@@ -4,6 +4,8 @@
 
 - Apps, tools and games ported/ made by @Steward https://github.com/steward-fu/website/releases/tag/miyoo-a30
 
+- Music Player @Ninoh-Fox https://github.com/Ninoh-FOX/GMU_miyoo_a30
+
 - Firmware etc. https://www.lomiyoo.com/en/gujianxiazai.html 
 
 Direct Links: (Their site is slow)
