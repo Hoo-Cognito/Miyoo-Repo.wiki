@@ -38,6 +38,9 @@ APPS:
 - Miyoo with wifi into a gamepad
 https://github.com/adildsw/WiPadRetro
 
+- Pico- Exploror @Schmurtz
+https://github.com/schmurtzm/Onion-Pico-Explorer/releases
+
 - Saves Back-up app (in testing) @Jesse
 https://github.com/jesseleite/miyoo-onion-backup-saves
 
