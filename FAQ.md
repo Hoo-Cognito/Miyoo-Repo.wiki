@@ -13,6 +13,9 @@
 **Q:** How do i enable sound in Drastic on MinUI? 
 **A:** https://github.com/steward-fu/nds/issues/36
 
+**Q** How do i fix issue with activity tracker after renaming of Roms?
+**A** https://joelchrono.xyz/blog/fix-activity-tracker-duplicates-miyoo-mini-plus/
+
 _
 -
 _
