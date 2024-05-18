@@ -35,6 +35,9 @@ https://github.com/steward-fu/n64
 https://github.com/XK9274/pico-8-wrapper-miyoo
 
 APPS:
+- Web-browser app (Lynx)
+https://discord.com/channels/529983248114122762/926552349609164872/1240765668157296650
+
 - Miyoo with wifi into a gamepad
 https://github.com/adildsw/WiPadRetro
 
@@ -51,6 +54,9 @@ Cpuclock test: https://discord.com/channels/529983248114122762/10631961144482897
 
 - Htop Port @allanxp4
 https://github.com/allanxp4/miyoo-htop
+
+- ZSH scripting app(trm)
+https://discord.com/channels/529983248114122762/926552349609164872/1240359580253556747
 
 - Additional Apps
 https://onionui.github.io/docs/community-apps
