@@ -1,3 +1,6 @@
+- CFW/ RA30 RetroArch overhaul
+https://github.com/jimgraygit/ra30
+
 - D-pad and ABXY is interchangeable with previous Miyoo's
 
 - Neither Gulikit or K-silver Hall joysticks works in the A30
