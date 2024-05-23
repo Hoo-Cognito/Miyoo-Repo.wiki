@@ -1,3 +1,6 @@
+- Purchase link
+https://www.aliexpress.us/item/3256806688793058.html
+
 - CFW/ RA30 RetroArch overhaul
 https://github.com/jimgraygit/ra30
 
