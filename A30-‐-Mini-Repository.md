@@ -1,7 +1,7 @@
 - Purchase link
 https://www.aliexpress.us/item/3256806688793058.html
 
-- CFW/ RA30 RetroArch overhaul
+- RA30 RetroArch overhaul
 https://github.com/jimgraygit/ra30
 
 - D-pad and ABXY is interchangeable with previous Miyoo's (needs trimming of stem on the back. Sits too high/ tight.)
