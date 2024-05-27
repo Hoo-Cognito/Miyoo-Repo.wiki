@@ -6,6 +6,8 @@ https://github.com/jimgraygit/ra30
 
 - D-pad and ABXY is interchangeable with previous Miyoo's (needs trimming of stem on the back. Sits too high/ tight.)
 
+- 353 membranes fit after cutting excess off
+
 - Neither Gulikit or K-silver Hall joysticks works in the A30
 
 - Apps, tools and games ported/ made by @Steward https://github.com/steward-fu/website/releases/tag/miyoo-a30
