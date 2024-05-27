@@ -13,7 +13,7 @@ Allium
 MinUI 
 -
 
-(6. May.) https://github.com/shauninman/MinUI/releases :@shauninman 
+(24. May.) https://github.com/shauninman/MinUI/releases :@shauninman 
 - FORK: MyMinUI (16. Apr.) https://github.com/Turro75/MyMinUI/releases @turro75 
 - MinUi is good if you have a "small" selection of games that you know you want to play. Its fast and snappy. Gets you into action faster than the others. But almost no customization or advanced features from a clean install
 (With the fork of MyMinUI and the added features found in [Software](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software) its becoming a more well-rounded option.)
