@@ -20,6 +20,8 @@ https://www.litnxt.com/products/customize-cross-abxy-buttons-kit-for-miyoo-mini-
 (*removes the need for the tape mod, due to having longer rod/ higher free clearance.*) 
 https://www.thingiverse.com/thing:5691634
 
+Better d-pad v2 cnc milled https://www.etsy.com/listing/1723750904/
+
 **D-pad** 
 -
 
