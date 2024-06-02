@@ -7,7 +7,7 @@ Onion
 Allium 
 -
 
-( 30. Dec.) https://github.com/goweiwen/Allium/releases :@weiwen 
+( 1. June.) https://github.com/goweiwen/Allium/releases :@weiwen 
 - Allium have a quite decent UI stuck between mini and onion. Were it sits quite well. It does most things very decent. Balance between simple and complex.
 
 MinUI 
