@@ -16,7 +16,7 @@ Allium
 RA30 (clean-up of Miyoo A30)
 -
 
-RA30 RetroArch overhaul https://github.com/jimgraygit/ra30
+( 3. June) RA30 RetroArch overhaul https://github.com/jimgraygit/ra30
 
 Koriki 1.4.1 (9. Apr.)
 -
