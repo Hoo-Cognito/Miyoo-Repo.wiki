@@ -1,7 +1,7 @@
-MyMinUI
+MyMinUI (MinUI fork)
 -
 
-MyMinUI (2. June.) https://github.com/Turro75/MyMinUI/releases 
+(2. June.) https://github.com/Turro75/MyMinUI/releases 
 
 Koriki
 -
