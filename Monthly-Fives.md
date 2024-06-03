@@ -13,10 +13,10 @@ Allium
 
 ( 3. June.) https://github.com/goweiwen/Allium/releases
 
-Miyoo wifi gamepad
+RA30 (clean-up of Miyoo A30)
 -
 
-https://github.com/adildsw/WiPadRetro
+RA30 RetroArch overhaul https://github.com/jimgraygit/ra30
 
 Koriki 1.4.1 (9. Apr.)
 -
