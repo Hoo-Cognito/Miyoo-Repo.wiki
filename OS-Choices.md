@@ -21,13 +21,13 @@ MinUI
 Koriki 
 -
 
-(16. Apr..) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
+(16. Apr.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
 - Koriki behaves more like a parallel. There's some truly awesome themes. Got new RA integrated with GBA PM support.
 
 Telmi 
 -
 
-(4. Apr.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
+(4. May.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
 - Telmi is a no-nonsense experience for 2 things, audio stories and music.
 
 Unbricking Device 
