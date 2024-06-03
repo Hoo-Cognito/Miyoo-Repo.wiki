@@ -18,10 +18,10 @@ RA30 (clean-up of Miyoo A30)
 
 ( 3. June) RA30 RetroArch overhaul https://github.com/jimgraygit/ra30
 
-Koriki 1.4.1 (9. Apr.)
+CNC milled better D-pad
 -
 
-https://github.com/Rparadise-Team/Koriki/releases
+https://www.etsy.com/de-en/listing/1723750904/
 
 
 _
