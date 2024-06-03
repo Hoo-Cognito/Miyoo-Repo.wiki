@@ -21,7 +21,7 @@ MinUI
 Koriki 
 -
 
-(16. Apr.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
+(3. June.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
 - Koriki behaves more like a parallel. There's some truly awesome themes. Got new RA integrated with GBA PM support.
 
 Telmi 
