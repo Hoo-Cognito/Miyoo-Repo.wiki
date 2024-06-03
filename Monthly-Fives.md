@@ -1,17 +1,17 @@
-**Silicone covers**
+MyMinUI
 -
 
-MM/ MMP https://www.aliexpress.us/item/3256806563391410.html
+MyMinUI (2. June.) https://github.com/Turro75/MyMinUI/releases 
 
-New MMP backshell/ shoulder buttons
+Koriki
 -
-- @MissionSuccess
-- (PawGrip GBC-Style Grip | Miyoo Mini+) https://www.etsy.com/uk/listing/1691083988/
 
-N64 emu
+(3. June.) https://github.com/Rparadise-Team/Koriki/releases 
+
+Allium
 -
-- @ Steward
-- https://github.com/steward-fu/n64
+
+( 3. June.) https://github.com/goweiwen/Allium/releases
 
 Miyoo wifi gamepad
 -
