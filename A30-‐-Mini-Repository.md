@@ -7,7 +7,7 @@ OS/UI
 https://github.com/jimgraygit/ra30
 
 - BTN beta
-https://github.com/Rparadise-Team/BTN/releases/tag/BETA_v1
+https://github.com/Rparadise-Team/BTN/releases/tag/BTN_BETA1
 
 
 Firmware
