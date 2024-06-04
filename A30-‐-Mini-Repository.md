@@ -1,8 +1,13 @@
 - Purchase link
 https://www.aliexpress.us/item/3256806688793058.html
 
+OS/UI
+-
 - RA30 RetroArch overhaul
 https://github.com/jimgraygit/ra30
+
+- BTN beta
+https://github.com/Rparadise-Team/BTN/releases/tag/BETA_v1
 
 - D-pad and ABXY is interchangeable with previous Miyoo's (needs trimming of stem on the back. Sits too high/ tight.)
 
