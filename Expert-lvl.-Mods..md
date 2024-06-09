@@ -61,6 +61,11 @@ USB data
 -
 https://github.com/1arthur1/MiyooMini-USB-Support/tree/master
 
+USB c-c charging
+-
+-
+https://github.com/ide/usb-c-to-c-power-mod
+
 _
 -
 _
