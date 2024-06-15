@@ -9,6 +9,9 @@ https://github.com/jimgraygit/ra30
 - BTN beta
 https://github.com/Rparadise-Team/BTN/releases/tag/BTN_BETA1
 
+- Spruce
+https://github.com/tenlevels/spruce
+
 
 Firmware
 -
