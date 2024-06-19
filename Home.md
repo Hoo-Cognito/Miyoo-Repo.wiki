@@ -1,4 +1,4 @@
-Welcome to the Miyoo-Repo wiki!
+Welcome to the Miyoo-Repo wiki! ((MM+MMP) Find a30 [HERE](https://github.com/Hoo-Cognito/Other-Handheld-Repos/wiki/Miyoo-A30))
 
 If anyone have anything to add, kindly PM me (here or on Discord) with suggestions/ corrections etc.
 Threads to enjoy while WIP is ongoing here...
