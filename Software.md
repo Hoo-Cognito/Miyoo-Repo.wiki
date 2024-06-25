@@ -34,6 +34,9 @@ https://github.com/steward-fu/n64
 - Pico-8 Native Wrapper (help from @Steward sdl lib work) @XK
 https://github.com/XK9274/pico-8-wrapper-miyoo
 
+- Java player
+https://github.com/aweigit/freej2me-miyoomini/releases
+
 APPS:
 - Web-browser app (Lynx)
 https://discord.com/channels/529983248114122762/926552349609164872/1240765668157296650
