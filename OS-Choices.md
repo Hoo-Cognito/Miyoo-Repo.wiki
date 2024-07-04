@@ -39,6 +39,7 @@ Firmware
 -
 
 Latest uploaded in releases per. 4 of June 2024... https://github.com/Hoo-Cognito/Miyoo-Repo/releases
+
 https://www.lomiyoo.com/en/gujianxiazai.html
 Direct Links: (Their site is slow)
 - Miyoo A30 https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
