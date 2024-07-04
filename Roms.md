@@ -32,6 +32,9 @@ https://www.reddit.com/r/SBCGaming/comments/1byjtvp/sonic_mania_port_for_the_miy
 - port champ kaiten
 https://github.com/SebastianMaung/ChampKaitenPatissier/releases
 
+- Zelda OLB Port
+https://github.com/worthis/ZeldaOLB-new-engine/releases/tag/1.0.0
+
 - Docu about Rare Japanese McD NDS training game
 https://www.youtube.com/watch?v=-e6xOBCAVvA
 
