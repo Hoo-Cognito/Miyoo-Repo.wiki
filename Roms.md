@@ -41,6 +41,9 @@ https://github.com/bostrt/POSTAL-miyoo
 - Docu about Rare Japanese McD NDS training game
 https://www.youtube.com/watch?v=-e6xOBCAVvA
 
+- Space Cadet NDS decompilation
+https://github.com/headshot2017/3dpinball-nds/
+
 - Free/ legal games.
 https://gumpyfunction.itch.io/virtual-bmo
 
