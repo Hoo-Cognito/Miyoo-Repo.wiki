@@ -39,7 +39,7 @@ https://github.com/aweigit/freej2me-miyoomini/releases
 
 APPS:
 - Web-browser app (Lynx)
-https://discord.com/channels/529983248114122762/926552349609164872/1240765668157296650
+https://github.com/tailtwo/lynx-miyoo
 
 - Kidmode mp3 player
 https://github.com/pcorbel/storii
