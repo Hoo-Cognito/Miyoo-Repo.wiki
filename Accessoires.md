@@ -10,6 +10,10 @@ Gripcase
 - _v2-v4_ https://www.printables.com/model/297997
 - _MMP_ https://www.printables.com/model/446782
 
+Grip
+
+- _MMP_ https://www.etsy.com/listing/1649383824/miyoo-mini-plus-grip-aerated-digital
+
 Silicone covers
 - _MM/ MMP_ https://www.aliexpress.us/item/3256806563391410.html
 
