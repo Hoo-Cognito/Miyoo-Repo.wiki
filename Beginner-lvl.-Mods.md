@@ -8,6 +8,10 @@ Canada - https://metrogradegoods.com/product-category/retrogame/miyoo-mini-v2/ @
 
 France - https://www.etsy.com/market/sakura_retro_modding @sakuraretromodding 
 
+Spain - https://www.etsy.com/shop/PixelEmpireClan
+
+Australia - https://www.etsy.com/listing/1740726300/miyoo-mini-plus-metal-composite-d
+
 USA - https://www.etsy.com/listing/1380102486/ 
 ChristalGems
 
