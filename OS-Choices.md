@@ -13,7 +13,7 @@ Allium
 MinUI 
 -
 
-(6. July.) https://github.com/shauninman/MinUI/releases :@shauninman 
+(23. July.) https://github.com/shauninman/MinUI/releases :@shauninman 
 - FORK: MyMinUI (27. June.) https://github.com/Turro75/MyMinUI/releases @turro75 
 - MinUi is good if you have a "small" selection of games that you know you want to play. Its fast and snappy. Gets you into action faster than the others. But almost no customization or advanced features from a clean install
 (With the fork of MyMinUI and the added features found in [Software](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software) its becoming a more well-rounded option.)
@@ -21,13 +21,13 @@ MinUI
 Koriki 
 -
 
-(3. June.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
+(mid. June.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
 - Koriki behaves more like a parallel. There's some truly awesome themes. Got new RA integrated with GBA PM support.
 
 Telmi 
 -
 
-(Start June.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
+(26 July.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
 - Telmi is a no-nonsense experience for 2 things, audio stories and music.
 
 Unbricking Device 
@@ -47,13 +47,17 @@ Direct Links: (Their site is slow)
 - Miyoo mini V4 https://app.sugarsync.com/iris/wf/D4978471_09235444_474129
 - Miyoo Plus https://app.sugarsync.com/iris/wf/D4978471_09235444_146500
 - Miyoo Mini https://app.sugarsync.com/iris/wf/D4978471_09235444_031505
-- Black-Screen FM cdn.xuansiwei.com/d1017euc7526/1673248832195/jiuheipinggujian.zip
+- Black-Screen FW cdn.xuansiwei.com/d1017euc7526/1673248832195/jiuheipinggujian.zip
 
+Alternative links:
+- MM v2-v3 FW - https://github.com/Hoo-Cognito/Miyoo-Repo/releases/download/v.0.5/miyoo283_fw.img
+- MM v4 - https://github.com/Hoo-Cognito/Miyoo-Repo/releases/download/v.1.0/miyoo283_fw.img
+- MMP - https://github.com/Hoo-Cognito/Miyoo-Repo/releases/download/v.1.5/miyoo354_fw.img
 
-Which OS? (UI - UserInterface)
+Which OS? (UI/ Frontends)
 -
 
-Choosing which OS to install, depends on what your needs are.
+Choosing which "OS" to install, depends on what your needs are.
 
 Thought for mind... Just put one of each on their own sd cards and have fun. People are different. Some would prefer one OS over another. To sum it up. Those listed so far, are all good. But cater to different needs/ wants. None of them are overall better than the other.
 
