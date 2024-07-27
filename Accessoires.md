@@ -13,6 +13,7 @@ Gripcase
 Grip
 
 - _MMP_ https://www.etsy.com/listing/1649383824/miyoo-mini-plus-grip-aerated-digital
+- https://www.etsy.com/listing/1456311696/3d-printing-service-through-jlcpcb?variation0=4243719495
 
 Silicone covers
 - _MM/ MMP_ https://www.aliexpress.us/item/3256806563391410.html
