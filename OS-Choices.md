@@ -54,7 +54,7 @@ Alternative links:
 - MM v4 - https://github.com/Hoo-Cognito/Miyoo-Repo/releases/download/v.1.0/miyoo283_fw.img
 - MMP - https://github.com/Hoo-Cognito/Miyoo-Repo/releases/download/v.1.5/miyoo354_fw.img
 
-Which OS? (UI/ Frontends)
+Which OS/UI/CFE (CFW)
 -
 
 Choosing which "OS" to install, depends on what your needs are.
