@@ -27,7 +27,7 @@ Koriki
 Telmi 
 -
 
-(26 July.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
+(29 Aug.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
 - Telmi is a no-nonsense experience for 2 things, audio stories and music. It's a sleek and pretty interface with current support and steady updates.
 
 Unbricking Device 
