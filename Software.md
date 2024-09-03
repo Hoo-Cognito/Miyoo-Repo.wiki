@@ -24,6 +24,9 @@ https://github.com/DesiQuintans/ClearRecent
 - MinUI - Addons @Retrogamecorps
 https://github.com/retrogamecorps/GKD-Pixel-MinUI-Addons
 
+- MinUI - more paks
+https://github.com/ryanmsartor/RGXX-Custom-MinUI-Paks
+
 EMUS:
 - Drastic (NDS) rework for Miyoo etc. @Steward
 https://github.com/steward-fu/nds
