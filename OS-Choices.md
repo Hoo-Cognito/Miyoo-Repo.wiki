@@ -13,21 +13,21 @@ Allium
 MinUI 
 -
 
-(1. Sep.) https://github.com/shauninman/MinUI/releases :@shauninman 
-- FORK: MyMinUI (29. Aug.) https://github.com/Turro75/MyMinUI/releases @turro75 
+(end of. Sep.) https://github.com/shauninman/MinUI/releases :@shauninman 
+- FORK: MyMinUI (8. Oct.) https://github.com/Turro75/MyMinUI/releases @turro75 
 - MinUi is good if you have a "small" selection of games that you know you want to play. Its fast and snappy. Gets you into action faster than the others. But almost no customization or advanced features from a clean install. Benefit here is one card to rule them all, it even supports Miyoo's black sheep, the [A30](https://github.com/Hoo-Cognito/Other-Handheld-Repos/wiki/Miyoo-A30) now.
 (With the fork of MyMinUI and the added features found in [Software](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Software) its becoming a more well-rounded option.)
 
 Koriki 
 -
 
-(14 July.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
+(Start of oct.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
 - Koriki behaves more like a parallel. There's some truly awesome themes. Have new RA integrated with GBA link support (Pokemon trading etc.). Newest update adds software support for MMP v3. RTC units
 
 Telmi 
 -
 
-(29 Aug.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
+(10 oct.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
 - Telmi is a no-nonsense experience for 2 things, audio stories and music. It's a sleek and pretty interface with current support and steady updates.
 
 Unbricking Device 
