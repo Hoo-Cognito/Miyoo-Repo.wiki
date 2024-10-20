@@ -23,6 +23,8 @@ Koriki
 
 (Start of oct.) https://github.com/Rparadise-Team/Koriki/releases :@ninohfox
 - Koriki behaves more like a parallel. There's some truly awesome themes. Have new RA integrated with GBA link support (Pokemon trading etc.). Newest update adds software support for MMP v3. RTC units
+- "FORK": Koriki DMG edition
+https://github.com/Rparadise-Team/ATC-GB-DMG-COLOR/releases
 
 Telmi 
 -
