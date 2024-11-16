@@ -1,6 +1,8 @@
 **Cases**
 -
 
+Butt lid (Expanded battery bay)
+- https://www.thingiverse.com/thing:6641190
 
 Snapcase
 - _v2-v4_ https://www.printables.com/model/226410
