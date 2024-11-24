@@ -2,7 +2,7 @@ RTC
 -
 - @t_gecko - @steward_fu_
 
-Visual Reference for pre-existing RTC enabled MB's (CLICK HERE)[https://github.com/Hoo-Cognito/Miyoo_RTC/wiki/Visual-Confirmation-of-RTC-connection]
+Visual Reference for pre-existing RTC enabled MB's [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo_RTC/wiki/Visual-Confirmation-of-RTC-connection)
 
 Video: 
 - https://www.youtube.com/watch?v=jeSDyQ2cRbY
