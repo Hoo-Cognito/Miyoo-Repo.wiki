@@ -1,3 +1,6 @@
+-
+Needs formatting
+
 Miyoo v2
 The myth, the legend, the instigator...
 
@@ -35,6 +38,7 @@ The older brother, bigger and better... In some ways
 Miyoo Mini v4
 Much are improved with the V4, except the screen, which currently doesnt conform to the primary output of the MB. Which there are now both [firmware] for and [Onion] team have made a working solution aswell, which is included in latest Onion beta 4.3.0
 
+RTC enabled boards random drops 2024 https://github.com/Hoo-Cognito/Miyoo_RTC/wiki/Visual-Confirmation-of-RTC-connection
 
 Summarized
 Theres the OG Miyoo Mini V1 (small one with a phone battery),
