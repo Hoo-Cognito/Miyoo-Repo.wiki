@@ -1,3 +1,6 @@
+**Q:** Do my Miyoo have RTC?
+**A:** [Visual reference](https://github.com/Hoo-Cognito/Miyoo_RTC/wiki/Visual-Confirmation-of-RTC-connection)
+
 **Q:** My Games don't show up! 
 **A:** Press select and then A, refresh all Roms.
 
