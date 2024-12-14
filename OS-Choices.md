@@ -49,6 +49,7 @@ Direct Links: (Their site is slow)
 - Miyoo A30 https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
 - Miyoo A30 FM https://mega.nz/folder/oOE1RIRK#ny8vRYs_9YOzIdirhWGYTg
 - Miyoo mini V4 https://app.sugarsync.com/iris/wf/D4978471_09235444_474129
+- Miyoo v4 autumn 24 https://app.sugarsync.com/iris/wf/D4978471_09235444_7106755
 - Miyoo Plus https://app.sugarsync.com/iris/wf/D4978471_09235444_146500
 - Miyoo Mini https://app.sugarsync.com/iris/wf/D4978471_09235444_031505
 - Black-Screen FW cdn.xuansiwei.com/d1017euc7526/1673248832195/jiuheipinggujian.zip
