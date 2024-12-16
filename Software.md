@@ -59,6 +59,9 @@ https://github.com/jesseleite/miyoo-onion-backup-saves
 - APP Stress test
 https://github.com/psiroki/cornellbox/releases
 
+- Collections Switcher
+https://www.reddit.com/r/MiyooMini/comments/w3mqzo/collection_switcher_manage_multiple_lists_of/?rdt=55817
+
 Cpuclock test: https://discord.com/channels/529983248114122762/1063196114448289792/1234922464597770321
 
 - Htop Port @allanxp4
