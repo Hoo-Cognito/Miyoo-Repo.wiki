@@ -19,6 +19,12 @@
 **Q** How do i fix issue with activity tracker after renaming of Roms?
 **A** https://joelchrono.xyz/blog/fix-activity-tracker-duplicates-miyoo-mini-plus/
 
+**Q** My 2024 release V4 are not displaying proper resolution?
+**A** https://github.com/OnionUI/Onion/commit/aa329bac862a93e12839c1a46765cdc270a3e448#diff-d4c880409fa3390f8eb4c351c55b29767d309eea10ed79d9d206eee760f51c3c
+
+**Q** Inaccurate Battery readings on Miyoo Mini
+**A** https://github.com/OnionUI/Onion/pull/1712/commits
+
 _
 -
 _
