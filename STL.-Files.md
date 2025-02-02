@@ -1,3 +1,6 @@
+MadPawz (Best shoulders for MMP)
+https://makerworld.com/en/models/776445#profileId-713142
+
 D-pad
 
 D-Pad is universal between the Miyoo v2 and Miyoo +
