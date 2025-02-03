@@ -1,4 +1,6 @@
-COPY PASTED From online source.... ( missing)
+COPY PASTED From online source.... ( https://onionui.github.io/docs/installation
+
+https://docs.google.com/document/d/e/2PACX-1vQCTMHDUz2jJBPx3XbvXGVukRJ0t96JKe1gchuV9i5eo3RqY1mIwFx8H1Ja-3sQtFXcHh3U72O8DNcY/pub )
 
 Recently there was an issue with Miyoo Mini firmware due to an internal hardware change
 ******************
