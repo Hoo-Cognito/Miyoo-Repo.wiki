@@ -1,7 +1,7 @@
 Onion 
 -
 
-(24.June) https://github.com/OnionUI/Onion/releases :@aemiii91 - @t_gecko - @_xk_ - @totofaki-@schmurtz.
+(Jan 2025 beta) https://github.com/OnionUI/Onion/releases :@aemiii91 - @t_gecko - @_xk_ - @totofaki-@schmurtz.
 - Onion is the all-in choice, it has great compabillity across apps, roms and more. It also allows for the most customization and tweaking. Moreover it includes alot of QOL additions that really streamlines the entire emulator experience.
 [Tweaks for enabling RTC on supported MB's](https://github.com/Hoo-Cognito/Miyoo_RTC)
 
@@ -31,7 +31,7 @@ https://github.com/Rparadise-Team/ATC-GB-DMG-COLOR/releases
 Telmi 
 -
 
-(22 oct.) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
+(5. Feb. 2025) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
 - Telmi is a no-nonsense experience for 2 things, audio stories and music. It's a sleek and pretty interface with current support and steady updates.
 
 Unbricking Device 
