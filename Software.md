@@ -8,6 +8,9 @@ https://www.ghisler.com/
 - Mass rename/ change prefix etc. BulkRename
 https://www.bulkrenameutility.co.uk/Download.php
 
+- Data recovery (in case of corrupted etc. Cards)
+https://www.cgsecurity.org/wiki/TestDisk_Download
+
 OS:
 - Onion Subfolders @Schmurtz
 https://discord.com/channels/529983248114122762/891336865540620338/1168843092368048159
