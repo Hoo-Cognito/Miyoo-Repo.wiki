@@ -7,3 +7,11 @@ Hypr radio App - https://github.com/zoitrok/hypr-miyoo/releases
 New Overlay PAK - https://github.com/trashbytes/Miyoo-Handheld-Overlays
 
 Boot Screen Quote Randomizer - https://github.com/pitzho/mimi_quotes
+
+IPTV App - https://github.com/Moetchandon97/Pocket-tv
+
+Plex Client - https://github.com/jackharvest/PocketFlex
+
+Clock App - https://github.com/muxiasama/-MiyooClock
+
+FNAF experimental build - https://github.com/IC-0n417/FNaF-World-Miyoo/releases/tag/v0.0.1-experimental
