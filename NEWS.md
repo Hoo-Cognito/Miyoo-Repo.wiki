@@ -16,6 +16,4 @@ Clock App - https://github.com/muxiasama/-MiyooClock
 
 FNAF experimental build - https://github.com/IC-0n417/FNaF-World-Miyoo/releases/tag/v0.0.1-experimental
 
-Fallout 1 and 2
-- https://github.com/cacuracaptors/fallout1-ce-miyoomini 
-- https://github.com/cacuracaptors/fallout2-ce-miyoomini
+Fallout 1 and 2 - : https://github.com/cacuracaptors/fallout1-ce-miyoomini : https://github.com/cacuracaptors/fallout2-ce-miyoomini
