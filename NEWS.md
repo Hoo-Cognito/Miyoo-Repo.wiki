@@ -12,6 +12,8 @@ IPTV App - https://github.com/Moetchandon97/Pocket-tv
 
 Plex Client - https://github.com/jackharvest/PocketFlex
 
+PocketStream - https://github.com/IC-0n417/PocketStream
+
 Clock App - https://github.com/muxiasama/-MiyooClock
 
 FNAF experimental build - https://github.com/IC-0n417/FNaF-World-Miyoo/releases/tag/v0.0.1-experimental
