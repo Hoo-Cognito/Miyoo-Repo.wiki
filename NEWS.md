@@ -12,6 +12,8 @@ IPTV App - https://github.com/Moetchandon97/Pocket-tv
 
 Plex Client - https://github.com/jackharvest/PocketFlex
 
+Mixtape - https://github.com/snyderman3000/mixtape/releases/tag/v0.1.1
+
 PocketStream - https://github.com/IC-0n417/PocketStream
 
 Clock App - https://github.com/muxiasama/-MiyooClock
@@ -23,6 +25,12 @@ Fallout 1 - https://github.com/cacuracaptors/fallout1-ce-miyoomini
 Fallout 2 - https://github.com/cacuracaptors/fallout2-ce-miyoomini
 
 Pocket Cinema - https://github.com/quantumriftinteractive/PocketCinema
+
+Balatro - https://github.com/Producdevity/balatro-miyoo-mini-port/releases
+
+SpaceCadet Pinball - https://github.com/cacuracaptors/spacecadetpinball-miyoomini
+
+IcyMan - https://github.com/tahamasri/Icy-Man-Miyoo-Mini-Plus
 
 ADDITIONAL PORTS - 
 https://github.com/Producdevity/MiyooMini-Ports
