@@ -2,9 +2,9 @@ Onion
 -
 
 (21. Jan.-2026 beta) https://github.com/OnionUI/Onion/releases :@aemiii91 - @t_gecko - @_xk_ - @totofaki-@schmurtz.
+- FORK: OnionPlus https://github.com/Amiga500/Onion/releases
 - Onion is the all-in choice, it has great compabillity across apps, roms and more. It also allows for the most customization and tweaking. Moreover it includes alot of QOL additions that really streamlines the entire emulator experience.
 [Tweaks for enabling RTC on supported MB's](https://github.com/Hoo-Cognito/Miyoo_RTC)
-FORK - https://github.com/Amiga500/Onion/releases
 
 Allium 
 -
