@@ -16,6 +16,8 @@ Mixtape - https://github.com/snyderman3000/mixtape/releases/tag/v0.1.1
 
 PocketStream - https://github.com/IC-0n417/PocketStream
 
+RomManager - https://github.com/Plus-Cloud/RomManager
+
 Clock App - https://github.com/muxiasama/-MiyooClock
 
 FNAF experimental build - https://github.com/IC-0n417/FNaF-World-Miyoo/releases/tag/v0.0.1-experimental
@@ -31,6 +33,14 @@ Balatro - https://github.com/Producdevity/balatro-miyoo-mini-port/releases
 SpaceCadet Pinball - https://github.com/cacuracaptors/spacecadetpinball-miyoomini
 
 IcyMan - https://github.com/tahamasri/Icy-Man-Miyoo-Mini-Plus
+
+Hexen II - https://github.com/cacuracaptors/uhexen2-miyoomini
+
+Tomb Raider - https://github.com/cacuracaptors/OpenLara-miyoomini
+
+Skifree - https://github.com/cacuracaptors/skifree-miyoomini/releases
+
+Sega core - https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases/tag/v0.1
 
 ADDITIONAL PORTS - 
 https://github.com/Producdevity/MiyooMini-Ports
