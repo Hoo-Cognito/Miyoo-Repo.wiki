@@ -8,3 +8,10 @@ MM
 - V2; Jst. connecter battery, Wider buttons, bb9900' ish screens.
 - V3; boya?
 - V4; 2023 summer - 2024. Tighter tolerances on shell, new actuators for shoulders, menu, start and select. Resistor on usb port for charging. New screen again.
+
+
+_
+-
+_
+
+INDEX (back to the top) - [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki#index)
