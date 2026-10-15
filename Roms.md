@@ -16,33 +16,8 @@ https://docs.google.com/document/d/16rXswBhbYYEM1MP9jBoAohnm3g9zI8FKuhSXSCi3KMA/
 
 - Mega Pack Raze FPS Games (files for the port folder.)
 
-
-- Doom WAD collection 
-https://www.reddit.com/r/MiyooMini/comments/194linf/i_have_ported_over_200_doom_wads_for_our_miyoo/
-
-- Zelda Fan Game Ports @vitty85 
-https://archive.org/details/zelda-fan-game-ports-for-miyoo-mini-onion
-
-- Arcade Ports @vitty85 
-https://archive.org/details/arcade-ports-for-miyoo-mini-onion
-
-- Sonic Mania port @Snow 
-https://www.reddit.com/r/SBCGaming/comments/1byjtvp/sonic_mania_port_for_the_miyoo_mini/
-
-- port champ kaiten
-https://github.com/SebastianMaung/ChampKaitenPatissier/releases
-
-- Zelda OLB Port
-https://github.com/worthis/ZeldaOLB-new-engine/releases/tag/1.0.0
-
-- Postal port
-https://github.com/bostrt/POSTAL-miyoo
-
 - Docu about Rare Japanese McD NDS training game
 https://www.youtube.com/watch?v=-e6xOBCAVvA
-
-- Space Cadet NDS decompilation
-https://github.com/headshot2017/3dpinball-nds/
 
 - Free/ legal games.
 https://gumpyfunction.itch.io/virtual-bmo
