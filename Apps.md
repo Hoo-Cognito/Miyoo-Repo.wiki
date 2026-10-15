@@ -1,7 +1,5 @@
 Hypr radio App - https://github.com/zoitrok/hypr-miyoo/releases
 
-New Overlay PAK - https://github.com/trashbytes/Miyoo-Handheld-Overlays
-
 Boot Screen Quote Randomizer - https://github.com/pitzho/mimi_quotes
 
 IPTV App - https://github.com/Moetchandon97/Pocket-tv
