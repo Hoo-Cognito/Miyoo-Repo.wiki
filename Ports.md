@@ -26,5 +26,29 @@ Skifree - https://github.com/cacuracaptors/skifree-miyoomini/releases
 
 Nintendo 64 Ports - https://github.com/mr-finster/miyoo64
 
+- Doom WAD collection 
+https://www.reddit.com/r/MiyooMini/comments/194linf/i_have_ported_over_200_doom_wads_for_our_miyoo/
+
+- Zelda Fan Game Ports @vitty85 
+https://archive.org/details/zelda-fan-game-ports-for-miyoo-mini-onion
+
+- Arcade Ports @vitty85 
+https://archive.org/details/arcade-ports-for-miyoo-mini-onion
+
+- Sonic Mania port @Snow 
+https://www.reddit.com/r/SBCGaming/comments/1byjtvp/sonic_mania_port_for_the_miyoo_mini/
+
+- port champ kaiten
+https://github.com/SebastianMaung/ChampKaitenPatissier/releases
+
+- Zelda OLB Port
+https://github.com/worthis/ZeldaOLB-new-engine/releases/tag/1.0.0
+
+- Postal port
+https://github.com/bostrt/POSTAL-miyoo
+
+- Space Cadet NDS decompilation
+https://github.com/headshot2017/3dpinball-nds/
+
 ADDITIONAL PORTS - 
 https://github.com/Producdevity/MiyooMini-Ports
