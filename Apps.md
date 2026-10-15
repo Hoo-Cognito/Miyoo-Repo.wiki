@@ -25,9 +25,6 @@ https://github.com/muxiasama/-MiyooClock
 - Pocket Cinema
 https://github.com/quantumriftinteractive/PocketCinema
 
-- Sega core
-https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases/tag/v0.1
-
 - Web-browser app (Lynx)
 https://github.com/tailtwo/lynx-miyoo
 
