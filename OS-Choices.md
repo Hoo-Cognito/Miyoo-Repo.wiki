@@ -29,6 +29,12 @@ Koriki
 - "FORK": Koriki DMG edition
 https://github.com/Rparadise-Team/ATC-GB-DMG-COLOR/releases
 
+KidsOS
+-
+
+(Oct. 2029) https://github.com/coorasse/onionKidsOS
+- "A Miyoo Mini Plus for small kids. Turn it on, pick a game, play. Nothing else."
+
 Telmi 
 -
 
