@@ -1,30 +1,43 @@
 Let's a' go...
 
-Half Life Port - https://github.com/IC-0n417/half-life-miyoo-mini-plus
+- Half Life Port
+https://github.com/IC-0n417/half-life-miyoo-mini-plus
 
-Star Dew Valley Port - https://github.com/Producdevity/stardew-valley-miyoo-mini-port
+- Star Dew Valley Port
+https://github.com/Producdevity/stardew-valley-miyoo-mini-port
 
-FNAF experimental build - https://github.com/IC-0n417/FNaF-World-Miyoo/releases/tag/v0.0.1-experimental
+- FNAF experimental build
+https://github.com/IC-0n417/FNaF-World-Miyoo/releases/tag/v0.0.1-experimental
 
-Fallout 1 - https://github.com/cacuracaptors/fallout1-ce-miyoomini 
+- Fallout 1
+https://github.com/cacuracaptors/fallout1-ce-miyoomini 
 
-Fallout 2 - https://github.com/cacuracaptors/fallout2-ce-miyoomini
+- Fallout 2
+https://github.com/cacuracaptors/fallout2-ce-miyoomini
 
-Balatro - https://github.com/Producdevity/balatro-miyoo-mini-port/releases
+- Balatro
+https://github.com/Producdevity/balatro-miyoo-mini-port/releases
 
-SpaceCadet Pinball - https://github.com/cacuracaptors/spacecadetpinball-miyoomini
+- SpaceCadet Pinball
+https://github.com/cacuracaptors/spacecadetpinball-miyoomini
 
-IcyMan - https://github.com/tahamasri/Icy-Man-Miyoo-Mini-Plus
+- IcyMan
+https://github.com/tahamasri/Icy-Man-Miyoo-Mini-Plus
 
-Hexen II - https://github.com/cacuracaptors/uhexen2-miyoomini
+- Hexen II
+https://github.com/cacuracaptors/uhexen2-miyoomini
 
-Tomb Raider - https://github.com/cacuracaptors/OpenLara-miyoomini
+- Tomb Raider
+https://github.com/cacuracaptors/OpenLara-miyoomini
 
-MineCraft - https://github.com/DankMiimer/minecraft-bedrock-miyoo-mini-plus
+- MineCraft
+https://github.com/DankMiimer/minecraft-bedrock-miyoo-mini-plus
 
-Skifree - https://github.com/cacuracaptors/skifree-miyoomini/releases
+- Skifree
+https://github.com/cacuracaptors/skifree-miyoomini/releases
 
-Nintendo 64 Ports - https://github.com/mr-finster/miyoo64
+- Nintendo 64 Ports
+https://github.com/mr-finster/miyoo64
 
 - Doom WAD collection 
 https://www.reddit.com/r/MiyooMini/comments/194linf/i_have_ported_over_200_doom_wads_for_our_miyoo/
