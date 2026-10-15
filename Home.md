@@ -20,10 +20,16 @@ Threads to enjoy while WIP is ongoing here...
 - Beginner level Mods. ---------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Beginner-lvl.-Mods)
 - Accessoires ------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Accessoires)
 - Roms -------------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Roms)
+- Ports ------------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Ports)
+- Apps -------------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Apps)
 - FAQ --------------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/FAQ)
 - Overlays ---------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Overlays)
 - Changelog --------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Changelog)
+- Crash Course -----------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Crash-Course)
 - Monthly 5's ------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Monthly-Fives)
+- Tips & Tricks ----------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Tips-&-Tricks)
+- Story Time -------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/Story-Time)
+- STL. Files -------------------> [CLICK HERE](https://github.com/Hoo-Cognito/Miyoo-Repo/wiki/STL.-Files)
 
 
 
