@@ -38,7 +38,11 @@ Hexen II - https://github.com/cacuracaptors/uhexen2-miyoomini
 
 Tomb Raider - https://github.com/cacuracaptors/OpenLara-miyoomini
 
+MineCraft - https://github.com/DankMiimer/minecraft-bedrock-miyoo-mini-plus
+
 Skifree - https://github.com/cacuracaptors/skifree-miyoomini/releases
+
+Nintendo 64 Ports - https://github.com/mr-finster/miyoo64
 
 Sega core - https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases/tag/v0.1
 
