@@ -1,6 +1,9 @@
 - New Overlay PAK
 https://github.com/trashbytes/Miyoo-Handheld-Overlays
 
+- Overlay Pak
+https://github.com/SebVFX/Overlays-Retroarch/
+
 - Overlays @drkhrse
 https://github.com/drkhrse/drkhrse_miyoo_bezels
 
