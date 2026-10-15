@@ -1,22 +1,69 @@
-Hypr radio App - https://github.com/zoitrok/hypr-miyoo/releases
+- Hypr radio App
+https://github.com/zoitrok/hypr-miyoo/releases
 
-Boot Screen Quote Randomizer - https://github.com/pitzho/mimi_quotes
+- Boot Screen Quote Randomizer
+https://github.com/pitzho/mimi_quotes
 
-IPTV App - https://github.com/Moetchandon97/Pocket-tv
+- IPTV App
+https://github.com/Moetchandon97/Pocket-tv
 
-Plex Client - https://github.com/jackharvest/PocketFlex
+- Plex Client
+https://github.com/jackharvest/PocketFlex
 
-Mixtape - https://github.com/snyderman3000/mixtape/releases/tag/v0.1.1
+- Mixtape
+https://github.com/snyderman3000/mixtape/releases/tag/v0.1.1
 
-PocketStream - https://github.com/IC-0n417/PocketStream
+- PocketStream
+https://github.com/IC-0n417/PocketStream
 
-RomManager - https://github.com/Plus-Cloud/RomManager
+- RomManager
+https://github.com/Plus-Cloud/RomManager
 
-Clock App - https://github.com/muxiasama/-MiyooClock
+- Clock App
+https://github.com/muxiasama/-MiyooClock
 
-Pocket Cinema - https://github.com/quantumriftinteractive/PocketCinema
+- Pocket Cinema
+https://github.com/quantumriftinteractive/PocketCinema
 
-Sega core - https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases/tag/v0.1
+- Sega core
+https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases/tag/v0.1
+
+- Web-browser app (Lynx)
+https://github.com/tailtwo/lynx-miyoo
+
+- Kidmode mp3 player
+https://github.com/pcorbel/storii
+
+- Miyoo with wifi into a gamepad
+https://github.com/adildsw/WiPadRetro
+
+- Pico- Exploror @Schmurtz
+https://github.com/schmurtzm/Onion-Pico-Explorer/releases
+
+- PokeDex
+https://github.com/Yorisoft/pokedex_miyoo/releases
+
+- Saves Back-up app (in testing) @Jesse
+https://github.com/jesseleite/miyoo-onion-backup-saves
+
+- APP Stress test
+https://github.com/psiroki/cornellbox/releases
+
+- Collections Switcher
+https://www.reddit.com/r/MiyooMini/comments/w3mqzo/collection_switcher_manage_multiple_lists_of/?rdt=55817
+
+Cpuclock test: https://discord.com/channels/529983248114122762/1063196114448289792/1234922464597770321
+
+- Htop Port @allanxp4
+https://github.com/allanxp4/miyoo-htop
+
+- ZSH scripting app(trm)
+https://discord.com/channels/529983248114122762/926552349609164872/1240359580253556747
+
+- Additional Apps
+https://onionui.github.io/docs/community-apps
+
+https://cdn.discordapp.com/attachments/979073647685795880/1061416580380119081/Skraper_Mix_-_Miyoo_Mini_Big_Zoom_by_AchillesPDX.zip?ex=65f62238&is=65e3ad38&hm=66b178f58ca1f1ce4f5df3dc95562928971e3973804f308a2537368691998df7&
 
 ADDITIONAL PORTS - 
 https://github.com/Producdevity/MiyooMini-Ports
