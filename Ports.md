@@ -24,6 +24,9 @@ https://github.com/cacuracaptors/spacecadetpinball-miyoomini
 - IcyMan
 https://github.com/tahamasri/Icy-Man-Miyoo-Mini-Plus
 
+-GTA III
+https://github.com/Comaonetwo/re3-miyoo-mini
+
 - Hexen II
 https://github.com/cacuracaptors/uhexen2-miyoomini
 
@@ -35,6 +38,9 @@ https://github.com/DankMiimer/minecraft-bedrock-miyoo-mini-plus
 
 - Plant vs. Zombies
 https://github.com/Fnava1/pvz-portable-miyoo-
+
+- BroForce lite
+https://github.com/jajarom82/broforce-lite
 
 - Skifree
 https://github.com/cacuracaptors/skifree-miyoomini/releases
