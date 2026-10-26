@@ -33,6 +33,9 @@ https://github.com/cacuracaptors/OpenLara-miyoomini
 - MineCraft
 https://github.com/DankMiimer/minecraft-bedrock-miyoo-mini-plus
 
+- Plant vs. Zombies
+https://github.com/Fnava1/pvz-portable-miyoo-
+
 - Skifree
 https://github.com/cacuracaptors/skifree-miyoomini/releases
 
