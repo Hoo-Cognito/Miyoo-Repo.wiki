@@ -35,7 +35,7 @@ EMUS:
 https://github.com/steward-fu/nds
 
 - Sega core
-https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases/tag/v0.1
+https://github.com/ProRapSuperstarOriginalMaster/Yabadabadoo/releases/
 
 - N64 @ Steward
 https://github.com/steward-fu/n64
