@@ -55,6 +55,8 @@ https://github.com/schmurtzm/Onion-Pico-Explorer/releases
 - PokeDex
 https://github.com/Yorisoft/pokedex_miyoo/releases
 
+- WiFi analyzer
+
 - Saves Back-up app (in testing) @Jesse
 https://github.com/jesseleite/miyoo-onion-backup-saves
 
