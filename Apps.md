@@ -1,6 +1,9 @@
 - Lynx browser
 https://github.com/tailtwo/lynx-miyoo / Requires the MMP device or a WiFi modded MM device.
 
+- SoundLab
+https://slop.kitchen/soundlab
+
 - Kid (*lock*) mode MP3 player
 https://github.com/pcorbel/storii / Those pesky kids can make rocks levitate and concrete combust, better be safe. ^^
 
@@ -22,8 +25,14 @@ https://github.com/snyderman3000/mixtape/releases/tag/v0.1.1
 - PocketStream
 https://github.com/IC-0n417/PocketStream
 
-- RomManager
+- Rom Manager
 https://github.com/Plus-Cloud/RomManager
+
+- Port Manager
+https://github.com/ksielick/portmanager-miyoo
+
+- Cpu Overclock tool
+https://github.com/LiveLoveLinux/Cpu_Overclock_Onion_OS
 
 - Clock App
 https://github.com/muxiasama/-MiyooClock
