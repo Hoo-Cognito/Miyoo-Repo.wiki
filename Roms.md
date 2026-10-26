@@ -25,6 +25,9 @@ https://gumpyfunction.itch.io/virtual-bmo
 - Stepper (Music/ sequencer)
 https://badd10de.itch.io/stepper-gba
 
+- Last Light
+https://slop.kitchen/lastlight
+
 - Music Tracker
 https://github.com/djdiskmachine/LittleGPTracker/releases
 
