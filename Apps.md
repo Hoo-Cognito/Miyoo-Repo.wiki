@@ -20,7 +20,10 @@ https://github.com/Moetchandon97/Pocket-tv
 https://github.com/jackharvest/PocketFlex
 
 - Mixtape
-https://github.com/snyderman3000/mixtape/releases/tag/v0.1.1
+https://github.com/snyderman3000/mixtape
+
+- Cyberspace
+https://github.com/snyderman3000/Cyberspace.miyoo
 
 - PocketStream
 https://github.com/IC-0n417/PocketStream
@@ -33,6 +36,9 @@ https://github.com/ksielick/portmanager-miyoo
 
 - Cpu Overclock tool
 https://github.com/LiveLoveLinux/Cpu_Overclock_Onion_OS
+
+- CPU overclock app
+https://github.com/retroshelf64nmore/miyoo-overclock/releases/tag/v1.0.2
 
 - Clock App
 https://github.com/muxiasama/-MiyooClock
