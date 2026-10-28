@@ -69,6 +69,9 @@ https://github.com/worthis/ZeldaOLB-new-engine/releases/tag/1.0.0
 - Postal port
 https://github.com/bostrt/POSTAL-miyoo
 
+- Risk of Rain
+https://github.com/Fnava1/risk-of-rain-miyoo
+
 - Space Cadet NDS decompilation
 https://github.com/headshot2017/3dpinball-nds/
 
