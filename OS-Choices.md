@@ -1,7 +1,7 @@
 RedOnion (OnionPlus/ Onion fork a possible successor)
 -
 
-(Oct. 2026) https://github.com/Amiga500/Onion/releases
+(28 Oct. 2026) https://github.com/Amiga500/Onion/releases
 
 
 Onion
