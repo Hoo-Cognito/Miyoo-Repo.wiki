@@ -69,6 +69,9 @@ https://github.com/worthis/ZeldaOLB-new-engine/releases/tag/1.0.0
 - Postal port
 https://github.com/bostrt/POSTAL-miyoo
 
+-Need for Madness
+https://github.com/WollyMonjac/Need-for-Madness---Miyoo-Mini-V2
+
 - Risk of Rain
 https://github.com/Fnava1/risk-of-rain-miyoo
 
