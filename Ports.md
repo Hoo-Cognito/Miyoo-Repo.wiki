@@ -24,7 +24,7 @@ https://github.com/cacuracaptors/spacecadetpinball-miyoomini
 - IcyMan
 https://github.com/tahamasri/Icy-Man-Miyoo-Mini-Plus
 
--GTA III
+- GTA III
 https://github.com/Comaonetwo/re3-miyoo-mini
 
 - Hexen II
