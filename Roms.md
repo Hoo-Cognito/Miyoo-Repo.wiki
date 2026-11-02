@@ -22,6 +22,9 @@ https://www.youtube.com/watch?v=-e6xOBCAVvA
 - Free/ legal games.
 https://gumpyfunction.itch.io/virtual-bmo
 
+- NFL
+https://86-branding.itch.io/pixel-football-27
+
 - Stepper (Music/ sequencer)
 https://badd10de.itch.io/stepper-gba
 
