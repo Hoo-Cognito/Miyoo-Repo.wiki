@@ -34,10 +34,16 @@ Koriki
 - "FORK": Koriki DMG edition
 https://github.com/Rparadise-Team/ATC-GB-DMG-COLOR/releases
 
+CartOS
+-
+
+(1. Nov. 2026) https://github.com/EntertainmentMuch144/CartOS
+Cartridge insert animation OS
+
 KidsOS
 -
 
-(Oct. 2029) https://github.com/coorasse/onionKidsOS
+(Oct. 2026) https://github.com/coorasse/onionKidsOS
 - "A Miyoo Mini Plus for small kids. Turn it on, pick a game, play. Nothing else."
 
 Telmi 
@@ -45,6 +51,12 @@ Telmi
 
 (26. Jan. 2026) https://github.com/DantSu/Telmi-story-teller/releases : @dantsu_ 
 - Telmi is a no-nonsense experience for 2 things, audio stories and music. It's a sleek and pretty interface with current support and steady updates.
+
+Aerostar
+-
+
+(Oct. 2026) https://lostmetroid.itch.io/aerostar
+- Animated frontend
 
 Unbricking Device 
 -
