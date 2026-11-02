@@ -14,7 +14,7 @@ Onion
 Allium 
 -
 
-( 4. Nov. 2025) https://github.com/goweiwen/Allium/releases :@weiwen 
+( 8. April. 2026) https://github.com/goweiwen/Allium/releases :@weiwen 
 - Allium have a quite good UI stuck between MinUI and Onion. Were it sits quite well. It does most things very well. Strikes a great balance between simple and complex.
 
 MinUI 
