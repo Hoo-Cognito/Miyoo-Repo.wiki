@@ -34,6 +34,9 @@ https://github.com/Plus-Cloud/RomManager
 - Port Manager
 https://github.com/ksielick/portmanager-miyoo
 
+- Emu Sort
+https://github.com/Ductran216/emusort-onion-os
+
 - Cpu Overclock tool
 https://github.com/LiveLoveLinux/Cpu_Overclock_Onion_OS
 
