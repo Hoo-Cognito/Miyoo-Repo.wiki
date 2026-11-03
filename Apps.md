@@ -1,3 +1,6 @@
+- MiniDeck (Cyberdeck'ification)
+https://github.com/zakijss/MiniDeck
+
 - Lynx browser
 https://github.com/tailtwo/lynx-miyoo / Requires the MMP device or a WiFi modded MM device.
 
