@@ -27,6 +27,9 @@ https://github.com/tahamasri/Icy-Man-Miyoo-Mini-Plus
 - GTA III
 https://github.com/Comaonetwo/re3-miyoo-mini
 
+- Quake II
+https://github.com/ksielick/quake2-miyoomini
+
 - Hexen II
 https://github.com/cacuracaptors/uhexen2-miyoomini
 
