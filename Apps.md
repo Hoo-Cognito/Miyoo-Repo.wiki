@@ -7,6 +7,9 @@ https://github.com/tailtwo/lynx-miyoo / Requires the MMP device or a WiFi modded
 - SoundLab
 https://slop.kitchen/soundlab
 
+- Life counter for MTG
+https://github.com/Jelly-Fish-Dev/Miyoo-Life-Counter
+
 - Kid (*lock*) mode MP3 player
 https://github.com/pcorbel/storii / Those pesky kids can make rocks levitate and concrete combust, better be safe. ^^
 
