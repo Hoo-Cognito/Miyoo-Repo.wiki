@@ -78,6 +78,9 @@ https://github.com/WollyMonjac/Need-for-Madness---Miyoo-Mini-V2
 - Risk of Rain
 https://github.com/Fnava1/risk-of-rain-miyoo
 
+- Minit 
+https://github.com/devarshi16/minit-miyoo
+
 - Space Cadet NDS decompilation
 https://github.com/headshot2017/3dpinball-nds/
 
