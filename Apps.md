@@ -34,6 +34,9 @@ https://github.com/jackharvest/PocketFlex
 - Mixtape
 https://github.com/snyderman3000/mixtape
 
+- AMB-1
+https://github.com/AnyUser91/AMB-1-Miyoo-Mini
+
 - Cyberspace
 https://github.com/snyderman3000/Cyberspace.miyoo
 
