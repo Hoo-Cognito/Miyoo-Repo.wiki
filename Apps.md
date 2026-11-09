@@ -1,3 +1,6 @@
+- Battery optimize/monitor for MMP
+https://github.com/ksielick/batterymonitor-miyoo
+
 - MiniDeck (Cyberdeck'ification)
 https://github.com/zakijss/MiniDeck
 
