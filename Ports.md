@@ -51,6 +51,9 @@ https://github.com/cacuracaptors/skifree-miyoomini/releases
 - Nintendo 64 Ports
 https://github.com/mr-finster/miyoo64
 
+- EndlessSky
+https://github.com/zakijss/EndlessSky
+
 - Doom WAD collection 
 https://www.reddit.com/r/MiyooMini/comments/194linf/i_have_ported_over_200_doom_wads_for_our_miyoo/
 
