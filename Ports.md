@@ -15,6 +15,9 @@ https://github.com/cacuracaptors/fallout1-ce-miyoomini
 - Fallout 2
 https://github.com/cacuracaptors/fallout2-ce-miyoomini
 
+- Diablo II
+https://github.com/Comaonetwo/diablo2-miyoo-mini/
+
 - Balatro
 https://github.com/Producdevity/balatro-miyoo-mini-port/releases
 
@@ -80,6 +83,9 @@ https://github.com/WollyMonjac/Need-for-Madness---Miyoo-Mini-V2
 
 - Risk of Rain
 https://github.com/Fnava1/risk-of-rain-miyoo
+
+-  Kingdom New Lands
+https://github.com/devarshi16/kingdom-miyoo
 
 - Minit 
 https://github.com/devarshi16/minit-miyoo
