@@ -1,3 +1,6 @@
+- Claude Agent (on Wi-fi device)
+https://github.com/cacuracaptors/claude-agent-miyoo
+
 - Battery optimize/monitor for MMP
 https://github.com/ksielick/batterymonitor-miyoo
 
